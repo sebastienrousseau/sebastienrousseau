@@ -5,14 +5,14 @@
  "site": "https://sebastienrousseau.com",
  "github": "https://github.com/sebastienrousseau",
  "numbers": {
-  "all_time_downloads": 55038008,
-  "recent_downloads": 2450185,
+  "all_time_downloads": 55052117,
+  "recent_downloads": 2456195,
   "github_stars": 762,
   "packages": 213,
   "window_days": 30,
-  "as_of": "2026-11-28",
+  "as_of": "2026-11-29",
   "display": {
-   "all_time_downloads": "55M",
+   "all_time_downloads": "55.1M",
    "recent_downloads": "2.5M",
    "github_stars": "762",
    "packages": "213"
@@ -89,7 +89,7 @@
      "text": "Multi-algorithm password hashing with a typed policy, PHC storage and auto-rehash on drift.",
      "url": "https://github.com/sebastienrousseau/hsh",
      "stars": 22,
-     "downloads": 14803
+     "downloads": 14804
     },
     {
      "name": "passmcp",
@@ -114,7 +114,7 @@
      "text": "Secure-by-default static sites with WCAG 2.2 AA validation and CSP and SRI hardening.",
      "url": "https://github.com/sebastienrousseau/static-site-generator",
      "stars": 61,
-     "downloads": 61860
+     "downloads": 61867
     },
     {
      "name": "noyalib",
@@ -122,7 +122,7 @@
      "text": "YAML 1.2 for Rust: zero unsafe, full serde, lossless CST editing and JSON Schema.",
      "url": "https://github.com/sebastienrousseau/noyalib",
      "stars": 13,
-     "downloads": 1618372
+     "downloads": 1621376
     },
     {
      "name": "rlg",
@@ -130,7 +130,7 @@
      "text": "Near-lock-free structured logging with OTLP export and a built-in MCP server.",
      "url": "https://github.com/sebastienrousseau/rlg",
      "stars": 6,
-     "downloads": 135938
+     "downloads": 136003
     },
     {
      "name": "libmake",
@@ -138,7 +138,7 @@
      "text": "A code generator that removes the repetitive work of building high-quality Rust libraries.",
      "url": "https://github.com/sebastienrousseau/libmake",
      "stars": 30,
-     "downloads": 30980
+     "downloads": 30984
     }
    ]
   },
