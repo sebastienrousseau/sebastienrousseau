@@ -76,65 +76,65 @@
    "as_of": "2026-11-29",
    "closed": 344,
    "closed_through": "2026-10-27",
-   "recent": 239,
+   "recent": 240,
    "repo": "cpp-config",
-   "total": 589
+   "total": 590
   },
   "@sebastienrousseau/crypto-api": {
    "as_of": "2026-11-29",
    "closed": 3313,
    "closed_through": "2026-10-27",
-   "recent": 416,
+   "recent": 421,
    "repo": "crypto-service",
-   "total": 3796
+   "total": 3801
   },
   "@sebastienrousseau/crypto-benchmarks": {
    "as_of": "2026-11-29",
    "closed": 3285,
    "closed_through": "2026-10-27",
-   "recent": 723,
+   "recent": 724,
    "repo": "crypto-service",
-   "total": 4091
+   "total": 4092
   },
   "@sebastienrousseau/crypto-cbom": {
    "as_of": "2026-11-29",
    "closed": 3763,
    "closed_through": "2026-10-27",
-   "recent": 462,
+   "recent": 463,
    "repo": "crypto-service",
-   "total": 4310
+   "total": 4311
   },
   "@sebastienrousseau/crypto-cli": {
    "as_of": "2026-11-29",
    "closed": 3865,
    "closed_through": "2026-10-27",
-   "recent": 537,
+   "recent": 540,
    "repo": "crypto-service",
-   "total": 4493
+   "total": 4496
   },
   "@sebastienrousseau/crypto-edge": {
    "as_of": "2026-11-29",
    "closed": 3338,
    "closed_through": "2026-10-27",
-   "recent": 596,
+   "recent": 598,
    "repo": "crypto-service",
-   "total": 4026
+   "total": 4028
   },
   "@sebastienrousseau/crypto-kms": {
    "as_of": "2026-11-29",
    "closed": 3823,
    "closed_through": "2026-10-27",
-   "recent": 590,
+   "recent": 592,
    "repo": "crypto-service",
-   "total": 4529
+   "total": 4531
   },
   "@sebastienrousseau/crypto-lib": {
    "as_of": "2026-11-29",
    "closed": 7552,
    "closed_through": "2026-10-27",
-   "recent": 922,
+   "recent": 938,
    "repo": "crypto-service",
-   "total": 8700
+   "total": 8716
   },
   "@sebastienrousseau/crypto-lsp": {
    "as_of": "2026-11-29",
@@ -148,25 +148,25 @@
    "as_of": "2026-11-29",
    "closed": 3692,
    "closed_through": "2026-10-27",
-   "recent": 711,
+   "recent": 714,
    "repo": "crypto-service",
-   "total": 4506
+   "total": 4509
   },
   "@sebastienrousseau/crypto-middleware": {
    "as_of": "2026-11-29",
    "closed": 3314,
    "closed_through": "2026-10-27",
-   "recent": 428,
+   "recent": 429,
    "repo": "crypto-service",
-   "total": 3800
+   "total": 3801
   },
   "@sebastienrousseau/crypto-prisma": {
    "as_of": "2026-11-29",
    "closed": 3202,
    "closed_through": "2026-10-27",
-   "recent": 453,
+   "recent": 459,
    "repo": "crypto-service",
-   "total": 3713
+   "total": 3719
   },
   "@sebastienrousseau/crypto-react": {
    "as_of": "2026-11-29",
@@ -985,7 +985,7 @@
      }
     },
     "packages": 91,
-    "recent": 2262885
+    "recent": 2268749
    }
   },
   "github": {
@@ -1259,7 +1259,7 @@
   "npm": {
    "as_of": "2026-11-29",
    "value": {
-    "all_time": 237260,
+    "all_time": 237301,
     "by": {
      "@sebastienrousseau/agtmls-wasm": {
       "all_time": 863,
@@ -1298,35 +1298,35 @@
       "repo": "config-kit"
      },
      "@sebastienrousseau/cpp-config": {
-      "all_time": 589,
+      "all_time": 590,
       "repo": "cpp-config"
      },
      "@sebastienrousseau/crypto-api": {
-      "all_time": 3796,
+      "all_time": 3801,
       "repo": "crypto-service"
      },
      "@sebastienrousseau/crypto-benchmarks": {
-      "all_time": 4091,
+      "all_time": 4092,
       "repo": "crypto-service"
      },
      "@sebastienrousseau/crypto-cbom": {
-      "all_time": 4310,
+      "all_time": 4311,
       "repo": "crypto-service"
      },
      "@sebastienrousseau/crypto-cli": {
-      "all_time": 4493,
+      "all_time": 4496,
       "repo": "crypto-service"
      },
      "@sebastienrousseau/crypto-edge": {
-      "all_time": 4026,
+      "all_time": 4028,
       "repo": "crypto-service"
      },
      "@sebastienrousseau/crypto-kms": {
-      "all_time": 4529,
+      "all_time": 4531,
       "repo": "crypto-service"
      },
      "@sebastienrousseau/crypto-lib": {
-      "all_time": 8700,
+      "all_time": 8716,
       "repo": "crypto-service"
      },
      "@sebastienrousseau/crypto-lsp": {
@@ -1334,15 +1334,15 @@
       "repo": "crypto-service"
      },
      "@sebastienrousseau/crypto-mcp": {
-      "all_time": 4506,
+      "all_time": 4509,
       "repo": "crypto-service"
      },
      "@sebastienrousseau/crypto-middleware": {
-      "all_time": 3800,
+      "all_time": 3801,
       "repo": "crypto-service"
      },
      "@sebastienrousseau/crypto-prisma": {
-      "all_time": 3713,
+      "all_time": 3719,
       "repo": "crypto-service"
      },
      "@sebastienrousseau/crypto-react": {
@@ -1555,7 +1555,7 @@
      }
     },
     "packages": 73,
-    "recent": 67797
+    "recent": 67838
    }
   },
   "pypi": {
