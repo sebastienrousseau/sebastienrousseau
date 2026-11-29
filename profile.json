@@ -5,16 +5,16 @@
  "site": "https://sebastienrousseau.com",
  "github": "https://github.com/sebastienrousseau",
  "numbers": {
-  "all_time_downloads": 55052158,
-  "recent_downloads": 2462100,
-  "github_stars": 762,
+  "all_time_downloads": 55063754,
+  "recent_downloads": 2468025,
+  "github_stars": 764,
   "packages": 213,
   "window_days": 30,
   "as_of": "2026-11-29",
   "display": {
    "all_time_downloads": "55.1M",
    "recent_downloads": "2.5M",
-   "github_stars": "762",
+   "github_stars": "764",
    "packages": "213"
   }
  },
@@ -47,7 +47,7 @@
      "lang": "Python",
      "text": "Parse CAMT, MT940, OFX, CSV and PDF bank statements into one unified transaction model.",
      "url": "https://github.com/sebastienrousseau/bankstatementparser",
-     "stars": 65,
+     "stars": 66,
      "downloads": 42433
     },
     {
@@ -73,7 +73,7 @@
      "text": "FIPS 203 ML-KEM for Rust. Pure Rust, no_std, ACVP 180/180 and KyberSlash-clean.",
      "url": "https://github.com/sebastienrousseau/kyberlib",
      "stars": 48,
-     "downloads": 10276
+     "downloads": 10289
     },
     {
      "name": "crypto-service",
@@ -81,7 +81,7 @@
      "text": "50+ classical and post-quantum algorithms, including ML-KEM, ML-DSA and SLH-DSA.",
      "url": "https://github.com/sebastienrousseau/crypto-service",
      "stars": 9,
-     "downloads": 78446
+     "downloads": 78449
     },
     {
      "name": "hsh",
@@ -89,7 +89,7 @@
      "text": "Multi-algorithm password hashing with a typed policy, PHC storage and auto-rehash on drift.",
      "url": "https://github.com/sebastienrousseau/hsh",
      "stars": 22,
-     "downloads": 14804
+     "downloads": 14805
     },
     {
      "name": "passmcp",
@@ -114,7 +114,7 @@
      "text": "Secure-by-default static sites with WCAG 2.2 AA validation and CSP and SRI hardening.",
      "url": "https://github.com/sebastienrousseau/static-site-generator",
      "stars": 61,
-     "downloads": 61867
+     "downloads": 61881
     },
     {
      "name": "noyalib",
@@ -122,7 +122,7 @@
      "text": "YAML 1.2 for Rust: zero unsafe, full serde, lossless CST editing and JSON Schema.",
      "url": "https://github.com/sebastienrousseau/noyalib",
      "stars": 13,
-     "downloads": 1621376
+     "downloads": 1623904
     },
     {
      "name": "rlg",
@@ -130,7 +130,7 @@
      "text": "Near-lock-free structured logging with OTLP export and a built-in MCP server.",
      "url": "https://github.com/sebastienrousseau/rlg",
      "stars": 6,
-     "downloads": 136003
+     "downloads": 136237
     },
     {
      "name": "libmake",
@@ -138,7 +138,7 @@
      "text": "A code generator that removes the repetitive work of building high-quality Rust libraries.",
      "url": "https://github.com/sebastienrousseau/libmake",
      "stars": 30,
-     "downloads": 30984
+     "downloads": 30987
     }
    ]
   },
@@ -186,6 +186,13 @@
  ],
  "articles": [
   {
+   "title": "From Vulnerability Lists to Exposure Management: UK Regulators on AI",
+   "topic": "APPLIED AI",
+   "date": "29 November 2026",
+   "published": "2026-11-29",
+   "url": "https://sebastienrousseau.com/2026-11-29-uk-regulators-ai-cyber-exposure-management/"
+  },
+  {
    "title": "Proving Signal Correct at the Machine-Code Level with AlphaProof Code",
    "topic": "APPLIED AI",
    "date": "28 November 2026",
@@ -198,13 +205,6 @@
    "date": "27 November 2026",
    "published": "2026-11-27",
    "url": "https://sebastienrousseau.com/2026-11-27-uk-regulators-quantum-risk-programme/"
-  },
-  {
-   "title": "Celestial Holography: Symmetry Turns Soft Physics into a Dual Theory",
-   "topic": "BANKING LEADERSHIP",
-   "date": "26 November 2026",
-   "published": "2026-11-26",
-   "url": "https://sebastienrousseau.com/2026-11-26-celestial-holography-soft-physics/"
   }
  ],
  "links": [
