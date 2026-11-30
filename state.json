@@ -161,164 +161,164 @@
    "total": 3801
   },
   "@sebastienrousseau/crypto-prisma": {
-   "as_of": "2026-11-29",
-   "closed": 3202,
-   "closed_through": "2026-10-27",
-   "recent": 459,
+   "as_of": "2026-11-30",
+   "closed": 3237,
+   "closed_through": "2026-10-28",
+   "recent": 444,
    "repo": "crypto-service",
    "total": 3719
   },
   "@sebastienrousseau/crypto-react": {
-   "as_of": "2026-11-29",
-   "closed": 3316,
-   "closed_through": "2026-10-27",
-   "recent": 463,
+   "as_of": "2026-11-30",
+   "closed": 3352,
+   "closed_through": "2026-10-28",
+   "recent": 427,
    "repo": "crypto-service",
    "total": 3841
   },
   "@sebastienrousseau/crypto-sdk": {
-   "as_of": "2026-11-29",
-   "closed": 3338,
-   "closed_through": "2026-10-27",
-   "recent": 452,
+   "as_of": "2026-11-30",
+   "closed": 3375,
+   "closed_through": "2026-10-28",
+   "recent": 437,
    "repo": "crypto-service",
    "total": 3855
   },
   "@sebastienrousseau/crypto-server": {
-   "as_of": "2026-11-29",
-   "closed": 4530,
-   "closed_through": "2026-10-27",
-   "recent": 654,
+   "as_of": "2026-11-30",
+   "closed": 4576,
+   "closed_through": "2026-10-28",
+   "recent": 633,
    "repo": "crypto-service",
-   "total": 5259
+   "total": 5275
   },
   "@sebastienrousseau/crypto-testing": {
-   "as_of": "2026-11-29",
-   "closed": 3261,
-   "closed_through": "2026-10-27",
-   "recent": 481,
+   "as_of": "2026-11-30",
+   "closed": 3307,
+   "closed_through": "2026-10-28",
+   "recent": 444,
    "repo": "crypto-service",
    "total": 3810
   },
   "@sebastienrousseau/crypto-typeorm": {
-   "as_of": "2026-11-29",
-   "closed": 3239,
-   "closed_through": "2026-10-27",
-   "recent": 419,
+   "as_of": "2026-11-30",
+   "closed": 3280,
+   "closed_through": "2026-10-28",
+   "recent": 411,
    "repo": "crypto-service",
-   "total": 3724
+   "total": 3731
   },
   "@sebastienrousseau/crypto-vue": {
-   "as_of": "2026-11-29",
-   "closed": 3249,
-   "closed_through": "2026-10-27",
-   "recent": 454,
+   "as_of": "2026-11-30",
+   "closed": 3299,
+   "closed_through": "2026-10-28",
+   "recent": 419,
    "repo": "crypto-service",
    "total": 3779
   },
   "@sebastienrousseau/crypto-wasm": {
-   "as_of": "2026-11-29",
-   "closed": 3633,
-   "closed_through": "2026-10-27",
-   "recent": 462,
+   "as_of": "2026-11-30",
+   "closed": 3673,
+   "closed_through": "2026-10-28",
+   "recent": 448,
    "repo": "crypto-service",
-   "total": 4167
+   "total": 4169
   },
   "@sebastienrousseau/csharp-config": {
-   "as_of": "2026-11-29",
-   "closed": 333,
-   "closed_through": "2026-10-27",
-   "recent": 235,
+   "as_of": "2026-11-30",
+   "closed": 334,
+   "closed_through": "2026-10-28",
+   "recent": 234,
    "repo": "csharp-config",
-   "total": 571
+   "total": 572
   },
   "@sebastienrousseau/dart-config": {
-   "as_of": "2026-11-29",
-   "closed": 321,
-   "closed_through": "2026-10-27",
-   "recent": 261,
+   "as_of": "2026-11-30",
+   "closed": 322,
+   "closed_through": "2026-10-28",
+   "recent": 259,
    "repo": "dart-config",
    "total": 585
   },
   "@sebastienrousseau/docker-config": {
-   "as_of": "2026-11-29",
-   "closed": 657,
-   "closed_through": "2026-10-27",
-   "recent": 1153,
+   "as_of": "2026-11-30",
+   "closed": 669,
+   "closed_through": "2026-10-28",
+   "recent": 1154,
    "repo": "docker-config",
-   "total": 1826
+   "total": 1839
   },
   "@sebastienrousseau/dotfiles": {
-   "as_of": "2026-11-29",
-   "closed": 13286,
-   "closed_through": "2026-10-27",
-   "recent": 4078,
+   "as_of": "2026-11-30",
+   "closed": 13467,
+   "closed_through": "2026-10-28",
+   "recent": 4077,
    "repo": "dotfiles",
-   "total": 17614
+   "total": 17813
   },
   "@sebastienrousseau/eslint-config": {
-   "as_of": "2026-11-29",
-   "closed": 6232,
-   "closed_through": "2026-10-27",
-   "recent": 3981,
+   "as_of": "2026-11-30",
+   "closed": 6315,
+   "closed_through": "2026-10-28",
+   "recent": 3976,
    "repo": "eslint-config",
-   "total": 10395
+   "total": 10446
   },
   "@sebastienrousseau/go-config": {
-   "as_of": "2026-11-29",
-   "closed": 327,
-   "closed_through": "2026-10-27",
-   "recent": 238,
+   "as_of": "2026-11-30",
+   "closed": 328,
+   "closed_through": "2026-10-28",
+   "recent": 233,
    "repo": "go-config",
    "total": 566
   },
   "@sebastienrousseau/java-config": {
-   "as_of": "2026-11-29",
-   "closed": 323,
-   "closed_through": "2026-10-27",
-   "recent": 248,
+   "as_of": "2026-11-30",
+   "closed": 325,
+   "closed_through": "2026-10-28",
+   "recent": 246,
    "repo": "java-config",
    "total": 573
   },
   "@sebastienrousseau/jsdoc-config": {
-   "as_of": "2026-11-29",
-   "closed": 4499,
-   "closed_through": "2026-10-27",
-   "recent": 1845,
+   "as_of": "2026-11-30",
+   "closed": 4525,
+   "closed_through": "2026-10-28",
+   "recent": 1841,
    "repo": "jsdoc-config",
-   "total": 6406
+   "total": 6419
   },
   "@sebastienrousseau/jspassgen": {
-   "as_of": "2026-11-29",
-   "closed": 270,
-   "closed_through": "2026-10-27",
-   "recent": 1342,
+   "as_of": "2026-11-30",
+   "closed": 279,
+   "closed_through": "2026-10-28",
+   "recent": 1351,
    "repo": "jspassgen",
-   "total": 1623
+   "total": 1636
   },
   "@sebastienrousseau/jspassgen-cli": {
-   "as_of": "2026-11-29",
+   "as_of": "2026-11-30",
    "closed": 0,
    "closed_through": "2026-11-17",
-   "recent": 613,
+   "recent": 625,
    "repo": "jspassgen-cli",
-   "total": 613
+   "total": 625
   },
   "@sebastienrousseau/jspassgen-lsp": {
-   "as_of": "2026-11-29",
+   "as_of": "2026-11-30",
    "closed": 0,
    "closed_through": "2026-11-17",
-   "recent": 669,
+   "recent": 680,
    "repo": "jspassgen-lsp",
-   "total": 669
+   "total": 680
   },
   "@sebastienrousseau/jspassgen-mcp": {
-   "as_of": "2026-11-29",
+   "as_of": "2026-11-30",
    "closed": 0,
    "closed_through": "2026-11-17",
-   "recent": 696,
+   "recent": 707,
    "repo": "jspassgen-mcp",
-   "total": 696
+   "total": 707
   },
   "@sebastienrousseau/knip-config": {
    "as_of": "2026-11-29",
@@ -985,7 +985,7 @@
      }
     },
     "packages": 91,
-    "recent": 2243516
+    "recent": 2249516
    }
   },
   "github": {
@@ -1259,7 +1259,7 @@
   "npm": {
    "as_of": "2026-11-29",
    "value": {
-    "all_time": 237304,
+    "all_time": 237653,
     "by": {
      "@sebastienrousseau/agtmls-wasm": {
       "all_time": 863,
@@ -1354,7 +1354,7 @@
       "repo": "crypto-service"
      },
      "@sebastienrousseau/crypto-server": {
-      "all_time": 5259,
+      "all_time": 5275,
       "repo": "crypto-service"
      },
      "@sebastienrousseau/crypto-testing": {
@@ -1362,7 +1362,7 @@
       "repo": "crypto-service"
      },
      "@sebastienrousseau/crypto-typeorm": {
-      "all_time": 3724,
+      "all_time": 3731,
       "repo": "crypto-service"
      },
      "@sebastienrousseau/crypto-vue": {
@@ -1370,11 +1370,11 @@
       "repo": "crypto-service"
      },
      "@sebastienrousseau/crypto-wasm": {
-      "all_time": 4167,
+      "all_time": 4169,
       "repo": "crypto-service"
      },
      "@sebastienrousseau/csharp-config": {
-      "all_time": 571,
+      "all_time": 572,
       "repo": "csharp-config"
      },
      "@sebastienrousseau/dart-config": {
@@ -1382,15 +1382,15 @@
       "repo": "dart-config"
      },
      "@sebastienrousseau/docker-config": {
-      "all_time": 1826,
+      "all_time": 1839,
       "repo": "docker-config"
      },
      "@sebastienrousseau/dotfiles": {
-      "all_time": 17614,
+      "all_time": 17813,
       "repo": "dotfiles"
      },
      "@sebastienrousseau/eslint-config": {
-      "all_time": 10395,
+      "all_time": 10446,
       "repo": "eslint-config"
      },
      "@sebastienrousseau/go-config": {
@@ -1402,23 +1402,23 @@
       "repo": "java-config"
      },
      "@sebastienrousseau/jsdoc-config": {
-      "all_time": 6406,
+      "all_time": 6419,
       "repo": "jsdoc-config"
      },
      "@sebastienrousseau/jspassgen": {
-      "all_time": 1623,
+      "all_time": 1636,
       "repo": "jspassgen"
      },
      "@sebastienrousseau/jspassgen-cli": {
-      "all_time": 613,
+      "all_time": 625,
       "repo": "jspassgen-cli"
      },
      "@sebastienrousseau/jspassgen-lsp": {
-      "all_time": 669,
+      "all_time": 680,
       "repo": "jspassgen-lsp"
      },
      "@sebastienrousseau/jspassgen-mcp": {
-      "all_time": 696,
+      "all_time": 707,
       "repo": "jspassgen-mcp"
      },
      "@sebastienrousseau/knip-config": {
@@ -1555,160 +1555,160 @@
      }
     },
     "packages": 73,
-    "recent": 67242
+    "recent": 67085
    }
   },
   "pypi": {
    "as_of": "2026-11-30",
    "value": {
-    "all_time": 529649,
+    "all_time": 530982,
     "by": {
      "acmt001": {
-      "all_time": 10343,
+      "all_time": 10347,
       "repo": "acmt001"
      },
      "acmt001-lsp": {
-      "all_time": 4419,
+      "all_time": 4426,
       "repo": "acmt001-lsp"
      },
      "acmt001-mcp": {
-      "all_time": 10404,
+      "all_time": 10409,
       "repo": "acmt001-mcp"
      },
      "agtmls": {
-      "all_time": 14618,
+      "all_time": 14628,
       "repo": "agtmls"
      },
      "agtmls-scorecard": {
-      "all_time": 937,
+      "all_time": 939,
       "repo": "agtmls-scorecard"
      },
      "akande": {
-      "all_time": 19360,
+      "all_time": 19369,
       "repo": "akande"
      },
      "ap2-iso20022": {
-      "all_time": 5015,
+      "all_time": 5018,
       "repo": "ap2-iso20022"
      },
      "audioanalyser": {
-      "all_time": 19475,
+      "all_time": 19478,
       "repo": ""
      },
      "bankstatementparser": {
-      "all_time": 43307,
+      "all_time": 43467,
       "repo": "bankstatementparser"
      },
      "bankstatementparser-loader-bacs": {
-      "all_time": 1046,
+      "all_time": 1111,
       "repo": "bankstatementparser-loader-bacs"
      },
      "bankstatementparser-loader-bai2": {
-      "all_time": 9405,
+      "all_time": 9465,
       "repo": "bankstatementparser-loader-bai2"
      },
      "bankstatementparser-loader-camt054": {
-      "all_time": 1021,
+      "all_time": 1088,
       "repo": "bankstatementparser-loader-camt054"
      },
      "bankstatementparser-loader-cfonb": {
-      "all_time": 1163,
+      "all_time": 1227,
       "repo": "bankstatementparser-loader-cfonb"
      },
      "bankstatementparser-loader-mt942": {
-      "all_time": 9333,
+      "all_time": 9403,
       "repo": "bankstatementparser-loader-mt942"
      },
      "bankstatementparser-loader-sepa": {
-      "all_time": 999,
+      "all_time": 1066,
       "repo": "bankstatementparser-loader-sepa"
      },
      "bankstatementparser-lsp": {
-      "all_time": 8532,
+      "all_time": 8608,
       "repo": "bankstatementparser-lsp"
      },
      "bankstatementparser-mcp": {
-      "all_time": 12227,
+      "all_time": 12307,
       "repo": "bankstatementparser-mcp"
      },
      "bankstatementparser-transport-ebics": {
-      "all_time": 1011,
+      "all_time": 1078,
       "repo": "bankstatementparser-transport-ebics"
      },
      "bankstatementparser-writer-ofx": {
-      "all_time": 1003,
+      "all_time": 1076,
       "repo": "bankstatementparser-writer-ofx"
      },
      "bankstatementparser-writer-qif": {
-      "all_time": 1032,
+      "all_time": 1110,
       "repo": "bankstatementparser-writer-qif"
      },
      "bankstatementparser-writer-swift": {
-      "all_time": 1013,
+      "all_time": 1087,
       "repo": "bankstatementparser-writer-swift"
      },
      "bankstatementparser-writer-xlsx": {
-      "all_time": 8716,
+      "all_time": 8767,
       "repo": "bankstatementparser-writer-xlsx"
      },
      "camt-exceptions": {
-      "all_time": 7746,
+      "all_time": 7750,
       "repo": "camt-exceptions"
      },
      "camt053": {
-      "all_time": 23119,
+      "all_time": 23130,
       "repo": "camt053"
      },
      "camt053-loader-mt940": {
-      "all_time": 10458,
+      "all_time": 10464,
       "repo": "camt053-loader-mt940"
      },
      "camt053-loader-mt942": {
-      "all_time": 7953,
+      "all_time": 7955,
       "repo": "camt053-loader-mt942"
      },
      "camt053-lsp": {
-      "all_time": 12166,
+      "all_time": 12175,
       "repo": "camt053-lsp"
      },
      "camt053-mcp": {
-      "all_time": 17693,
+      "all_time": 17705,
       "repo": "camt053-mcp"
      },
      "camt053-writer-xlsx": {
-      "all_time": 7325,
+      "all_time": 7332,
       "repo": "camt053-writer-xlsx"
      },
      "crypto-service-sdk-python": {
-      "all_time": 499,
+      "all_time": 500,
       "repo": "crypto-service-sdk-python"
      },
      "inclusio": {
-      "all_time": 4647,
+      "all_time": 4650,
       "repo": "inclusio"
      },
      "iso20022-bank-profile-mcp": {
-      "all_time": 5709,
+      "all_time": 5718,
       "repo": "iso20022-bank-profile-mcp"
      },
      "iso20022-evidence-pack-mcp": {
-      "all_time": 5136,
+      "all_time": 5148,
       "repo": "iso20022-evidence-pack-mcp"
      },
      "iso20022-mcp": {
-      "all_time": 11883,
+      "all_time": 11899,
       "repo": "iso20022-mcp"
      },
      "iso20022-readiness-suite-mcp": {
-      "all_time": 5103,
+      "all_time": 5114,
       "repo": "iso20022-readiness-suite-mcp"
      },
      "jspassgen": {
-      "all_time": 1248,
+      "all_time": 1252,
       "repo": "jspassgen-sdk-python"
      },
      "pacs008": {
-      "all_time": 11489,
+      "all_time": 11490,
       "repo": "pacs008"
      },
      "pacs008-loader-mt103": {
@@ -1716,35 +1716,35 @@
       "repo": "pacs008-loader-mt103"
      },
      "pacs008-mcp": {
-      "all_time": 8815,
+      "all_time": 8821,
       "repo": "pacs008-mcp"
      },
      "pain001": {
-      "all_time": 99392,
+      "all_time": 99431,
       "repo": "pain001"
      },
      "pain001-loader-mt101": {
-      "all_time": 18929,
+      "all_time": 18943,
       "repo": "pain001-loader-mt101"
      },
      "pain001-loader-xlsx": {
-      "all_time": 14785,
+      "all_time": 14792,
       "repo": "pain001-loader-xlsx"
      },
      "pain001-lsp": {
-      "all_time": 15893,
+      "all_time": 15906,
       "repo": "pain001-lsp"
      },
      "pain001-mcp": {
-      "all_time": 21074,
+      "all_time": 21097,
       "repo": "pain001-mcp"
      },
      "reconcile-mcp": {
-      "all_time": 5498,
+      "all_time": 5500,
       "repo": "reconcile-mcp"
      },
      "standards-sync": {
-      "all_time": 3183,
+      "all_time": 3204,
       "repo": "standards"
      },
      "structured-address-fix": {
@@ -1752,16 +1752,16 @@
       "repo": "structured-address-fix"
      },
      "structured-address-fix-mcp": {
-      "all_time": 4862,
+      "all_time": 4865,
       "repo": "structured-address-fix-mcp"
      },
      "talkwave": {
-      "all_time": 11640,
+      "all_time": 11642,
       "repo": "talkwave"
      }
     },
     "packages": 49,
-    "recent": 131155
+    "recent": 132488
    }
   }
  }
