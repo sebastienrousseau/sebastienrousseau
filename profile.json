@@ -6,7 +6,7 @@
  "github": "https://github.com/sebastienrousseau",
  "numbers": {
   "all_time_downloads": 55126708,
-  "recent_downloads": 2483346,
+  "recent_downloads": 2494245,
   "github_stars": 764,
   "packages": 213,
   "window_days": 30,
@@ -186,6 +186,13 @@
  ],
  "articles": [
   {
+   "title": "Treasury Is Going Corridor by Corridor, Not One Global Model",
+   "topic": "APPLIED AI",
+   "date": "30 November 2026",
+   "published": "2026-11-30",
+   "url": "https://sebastienrousseau.com/2026-11-30-treasury-corridor-by-corridor/"
+  },
+  {
    "title": "From Vulnerability Lists to Exposure Management: UK Regulators on AI",
    "topic": "APPLIED AI",
    "date": "29 November 2026",
@@ -198,13 +205,6 @@
    "date": "28 November 2026",
    "published": "2026-11-28",
    "url": "https://sebastienrousseau.com/2026-11-28-alphaproof-code-signal-machine-code-verification/"
-  },
-  {
-   "title": "Quantum Risk Is a Programme, Not an Algorithm Swap, Say UK Regulators",
-   "topic": "INFRA & CRYPTOGRAPHY",
-   "date": "27 November 2026",
-   "published": "2026-11-27",
-   "url": "https://sebastienrousseau.com/2026-11-27-uk-regulators-quantum-risk-programme/"
   }
  ],
  "links": [

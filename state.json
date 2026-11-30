@@ -591,6 +591,13 @@
    "value": {
     "items": [
      {
+      "date": "30 November 2026",
+      "published": "2026-11-30",
+      "title": "Treasury Is Going Corridor by Corridor, Not One Global Model",
+      "topic": "APPLIED AI",
+      "url": "https://sebastienrousseau.com/2026-11-30-treasury-corridor-by-corridor/"
+     },
+     {
       "date": "29 November 2026",
       "published": "2026-11-29",
       "title": "From Vulnerability Lists to Exposure Management: UK Regulators on AI",
@@ -603,13 +610,6 @@
       "title": "Proving Signal Correct at the Machine-Code Level with AlphaProof Code",
       "topic": "APPLIED AI",
       "url": "https://sebastienrousseau.com/2026-11-28-alphaproof-code-signal-machine-code-verification/"
-     },
-     {
-      "date": "27 November 2026",
-      "published": "2026-11-27",
-      "title": "Quantum Risk Is a Programme, Not an Algorithm Swap, Say UK Regulators",
-      "topic": "INFRA & CRYPTOGRAPHY",
-      "url": "https://sebastienrousseau.com/2026-11-27-uk-regulators-quantum-risk-programme/"
      }
     ]
    }
@@ -985,7 +985,7 @@
      }
     },
     "packages": 91,
-    "recent": 2283410
+    "recent": 2294309
    }
   },
   "github": {
