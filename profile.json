@@ -6,7 +6,7 @@
  "github": "https://github.com/sebastienrousseau",
  "numbers": {
   "all_time_downloads": 55220311,
-  "recent_downloads": 2518647,
+  "recent_downloads": 2527539,
   "github_stars": 764,
   "packages": 213,
   "window_days": 30,
@@ -186,6 +186,13 @@
  ],
  "articles": [
   {
+   "title": "948 Linux Privilege Escalations for $1.2M: What the AI Pipeline Cost",
+   "topic": "INFRA & CRYPTOGRAPHY",
+   "date": "1 December 2026",
+   "published": "2026-12-01",
+   "url": "https://sebastienrousseau.com/2026-12-01-ai-linux-privilege-escalation-pipeline-cost/"
+  },
+  {
    "title": "Treasury Is Going Corridor by Corridor, Not One Global Model",
    "topic": "APPLIED AI",
    "date": "30 November 2026",
@@ -198,13 +205,6 @@
    "date": "29 November 2026",
    "published": "2026-11-29",
    "url": "https://sebastienrousseau.com/2026-11-29-uk-regulators-ai-cyber-exposure-management/"
-  },
-  {
-   "title": "Proving Signal Correct at the Machine-Code Level with AlphaProof Code",
-   "topic": "APPLIED AI",
-   "date": "28 November 2026",
-   "published": "2026-11-28",
-   "url": "https://sebastienrousseau.com/2026-11-28-alphaproof-code-signal-machine-code-verification/"
   }
  ],
  "links": [
