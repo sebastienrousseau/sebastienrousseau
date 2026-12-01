@@ -169,162 +169,162 @@
    "total": 3719
   },
   "@sebastienrousseau/crypto-react": {
-   "as_of": "2026-11-30",
-   "closed": 3352,
-   "closed_through": "2026-10-28",
-   "recent": 428,
+   "as_of": "2026-12-01",
+   "closed": 3367,
+   "closed_through": "2026-10-29",
+   "recent": 419,
    "repo": "crypto-service",
    "total": 3842
   },
   "@sebastienrousseau/crypto-sdk": {
-   "as_of": "2026-11-30",
-   "closed": 3375,
-   "closed_through": "2026-10-28",
-   "recent": 437,
+   "as_of": "2026-12-01",
+   "closed": 3388,
+   "closed_through": "2026-10-29",
+   "recent": 431,
    "repo": "crypto-service",
-   "total": 3855
+   "total": 3856
   },
   "@sebastienrousseau/crypto-server": {
-   "as_of": "2026-11-30",
-   "closed": 4576,
-   "closed_through": "2026-10-28",
+   "as_of": "2026-12-01",
+   "closed": 4591,
+   "closed_through": "2026-10-29",
    "recent": 633,
    "repo": "crypto-service",
-   "total": 5275
+   "total": 5285
   },
   "@sebastienrousseau/crypto-testing": {
-   "as_of": "2026-11-30",
-   "closed": 3307,
-   "closed_through": "2026-10-28",
-   "recent": 444,
+   "as_of": "2026-12-01",
+   "closed": 3318,
+   "closed_through": "2026-10-29",
+   "recent": 435,
    "repo": "crypto-service",
-   "total": 3810
+   "total": 3812
   },
   "@sebastienrousseau/crypto-typeorm": {
-   "as_of": "2026-11-30",
-   "closed": 3280,
-   "closed_through": "2026-10-28",
-   "recent": 411,
+   "as_of": "2026-12-01",
+   "closed": 3292,
+   "closed_through": "2026-10-29",
+   "recent": 406,
    "repo": "crypto-service",
-   "total": 3731
+   "total": 3734
   },
   "@sebastienrousseau/crypto-vue": {
-   "as_of": "2026-11-30",
-   "closed": 3299,
-   "closed_through": "2026-10-28",
-   "recent": 419,
+   "as_of": "2026-12-01",
+   "closed": 3312,
+   "closed_through": "2026-10-29",
+   "recent": 411,
    "repo": "crypto-service",
-   "total": 3779
+   "total": 3780
   },
   "@sebastienrousseau/crypto-wasm": {
-   "as_of": "2026-11-30",
-   "closed": 3673,
-   "closed_through": "2026-10-28",
-   "recent": 448,
+   "as_of": "2026-12-01",
+   "closed": 3691,
+   "closed_through": "2026-10-29",
+   "recent": 439,
    "repo": "crypto-service",
-   "total": 4169
+   "total": 4172
   },
   "@sebastienrousseau/csharp-config": {
-   "as_of": "2026-11-30",
+   "as_of": "2026-12-01",
    "closed": 334,
-   "closed_through": "2026-10-28",
-   "recent": 234,
+   "closed_through": "2026-10-29",
+   "recent": 232,
    "repo": "csharp-config",
    "total": 572
   },
   "@sebastienrousseau/dart-config": {
-   "as_of": "2026-11-30",
+   "as_of": "2026-12-01",
    "closed": 322,
-   "closed_through": "2026-10-28",
-   "recent": 259,
+   "closed_through": "2026-10-29",
+   "recent": 257,
    "repo": "dart-config",
    "total": 585
   },
   "@sebastienrousseau/docker-config": {
-   "as_of": "2026-11-30",
-   "closed": 669,
-   "closed_through": "2026-10-28",
-   "recent": 1154,
+   "as_of": "2026-12-01",
+   "closed": 670,
+   "closed_through": "2026-10-29",
+   "recent": 1146,
    "repo": "docker-config",
-   "total": 1839
+   "total": 1843
   },
   "@sebastienrousseau/dotfiles": {
-   "as_of": "2026-11-30",
-   "closed": 13467,
-   "closed_through": "2026-10-28",
-   "recent": 4077,
+   "as_of": "2026-12-01",
+   "closed": 13512,
+   "closed_through": "2026-10-29",
+   "recent": 4258,
    "repo": "dotfiles",
-   "total": 17813
+   "total": 18054
   },
   "@sebastienrousseau/eslint-config": {
-   "as_of": "2026-11-30",
-   "closed": 6315,
-   "closed_through": "2026-10-28",
-   "recent": 3976,
+   "as_of": "2026-12-01",
+   "closed": 6346,
+   "closed_through": "2026-10-29",
+   "recent": 3917,
    "repo": "eslint-config",
-   "total": 10446
+   "total": 10501
   },
   "@sebastienrousseau/go-config": {
-   "as_of": "2026-11-30",
+   "as_of": "2026-12-01",
    "closed": 328,
-   "closed_through": "2026-10-28",
-   "recent": 233,
+   "closed_through": "2026-10-29",
+   "recent": 231,
    "repo": "go-config",
    "total": 566
   },
   "@sebastienrousseau/java-config": {
-   "as_of": "2026-11-30",
+   "as_of": "2026-12-01",
    "closed": 325,
-   "closed_through": "2026-10-28",
-   "recent": 246,
+   "closed_through": "2026-10-29",
+   "recent": 243,
    "repo": "java-config",
    "total": 573
   },
   "@sebastienrousseau/jsdoc-config": {
-   "as_of": "2026-11-30",
-   "closed": 4525,
-   "closed_through": "2026-10-28",
-   "recent": 1841,
+   "as_of": "2026-12-01",
+   "closed": 4533,
+   "closed_through": "2026-10-29",
+   "recent": 1835,
    "repo": "jsdoc-config",
-   "total": 6419
+   "total": 6426
   },
   "@sebastienrousseau/jspassgen": {
-   "as_of": "2026-11-30",
-   "closed": 279,
-   "closed_through": "2026-10-28",
-   "recent": 1351,
+   "as_of": "2026-12-01",
+   "closed": 280,
+   "closed_through": "2026-10-29",
+   "recent": 1355,
    "repo": "jspassgen",
-   "total": 1636
+   "total": 1644
   },
   "@sebastienrousseau/jspassgen-cli": {
-   "as_of": "2026-11-30",
+   "as_of": "2026-12-01",
    "closed": 0,
    "closed_through": "2026-11-17",
-   "recent": 625,
+   "recent": 643,
    "repo": "jspassgen-cli",
-   "total": 625
+   "total": 643
   },
   "@sebastienrousseau/jspassgen-lsp": {
-   "as_of": "2026-11-30",
+   "as_of": "2026-12-01",
    "closed": 0,
    "closed_through": "2026-11-17",
-   "recent": 680,
+   "recent": 696,
    "repo": "jspassgen-lsp",
-   "total": 680
+   "total": 696
   },
   "@sebastienrousseau/jspassgen-mcp": {
-   "as_of": "2026-11-30",
+   "as_of": "2026-12-01",
    "closed": 0,
    "closed_through": "2026-11-17",
-   "recent": 707,
+   "recent": 727,
    "repo": "jspassgen-mcp",
-   "total": 707
+   "total": 727
   },
   "@sebastienrousseau/knip-config": {
-   "as_of": "2026-11-30",
-   "closed": 659,
-   "closed_through": "2026-10-28",
-   "recent": 1152,
+   "as_of": "2026-12-01",
+   "closed": 661,
+   "closed_through": "2026-10-29",
+   "recent": 1140,
    "repo": "knip-config",
    "total": 1829
   },
@@ -985,7 +985,7 @@
      }
     },
     "packages": 91,
-    "recent": 2279479
+    "recent": 2290369
    }
   },
   "github": {
@@ -1259,7 +1259,7 @@
   "npm": {
    "as_of": "2026-11-30",
    "value": {
-    "all_time": 238315,
+    "all_time": 238704,
     "by": {
      "@sebastienrousseau/agtmls-wasm": {
       "all_time": 871,
@@ -1350,27 +1350,27 @@
       "repo": "crypto-service"
      },
      "@sebastienrousseau/crypto-sdk": {
-      "all_time": 3855,
+      "all_time": 3856,
       "repo": "crypto-service"
      },
      "@sebastienrousseau/crypto-server": {
-      "all_time": 5275,
+      "all_time": 5285,
       "repo": "crypto-service"
      },
      "@sebastienrousseau/crypto-testing": {
-      "all_time": 3810,
+      "all_time": 3812,
       "repo": "crypto-service"
      },
      "@sebastienrousseau/crypto-typeorm": {
-      "all_time": 3731,
+      "all_time": 3734,
       "repo": "crypto-service"
      },
      "@sebastienrousseau/crypto-vue": {
-      "all_time": 3779,
+      "all_time": 3780,
       "repo": "crypto-service"
      },
      "@sebastienrousseau/crypto-wasm": {
-      "all_time": 4169,
+      "all_time": 4172,
       "repo": "crypto-service"
      },
      "@sebastienrousseau/csharp-config": {
@@ -1382,15 +1382,15 @@
       "repo": "dart-config"
      },
      "@sebastienrousseau/docker-config": {
-      "all_time": 1839,
+      "all_time": 1843,
       "repo": "docker-config"
      },
      "@sebastienrousseau/dotfiles": {
-      "all_time": 17813,
+      "all_time": 18054,
       "repo": "dotfiles"
      },
      "@sebastienrousseau/eslint-config": {
-      "all_time": 10446,
+      "all_time": 10501,
       "repo": "eslint-config"
      },
      "@sebastienrousseau/go-config": {
@@ -1402,23 +1402,23 @@
       "repo": "java-config"
      },
      "@sebastienrousseau/jsdoc-config": {
-      "all_time": 6419,
+      "all_time": 6426,
       "repo": "jsdoc-config"
      },
      "@sebastienrousseau/jspassgen": {
-      "all_time": 1636,
+      "all_time": 1644,
       "repo": "jspassgen"
      },
      "@sebastienrousseau/jspassgen-cli": {
-      "all_time": 625,
+      "all_time": 643,
       "repo": "jspassgen-cli"
      },
      "@sebastienrousseau/jspassgen-lsp": {
-      "all_time": 680,
+      "all_time": 696,
       "repo": "jspassgen-lsp"
      },
      "@sebastienrousseau/jspassgen-mcp": {
-      "all_time": 707,
+      "all_time": 727,
       "repo": "jspassgen-mcp"
      },
      "@sebastienrousseau/knip-config": {
@@ -1555,7 +1555,7 @@
      }
     },
     "packages": 73,
-    "recent": 66565
+    "recent": 66664
    }
   },
   "pypi": {
