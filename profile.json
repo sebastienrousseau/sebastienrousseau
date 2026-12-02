@@ -5,16 +5,16 @@
  "site": "https://sebastienrousseau.com",
  "github": "https://github.com/sebastienrousseau",
  "numbers": {
-  "all_time_downloads": 55309213,
-  "recent_downloads": 2521962,
-  "github_stars": 765,
+  "all_time_downloads": 55316615,
+  "recent_downloads": 2532230,
+  "github_stars": 766,
   "packages": 213,
   "window_days": 30,
   "as_of": "2026-12-02",
   "display": {
    "all_time_downloads": "55.3M",
    "recent_downloads": "2.5M",
-   "github_stars": "765",
+   "github_stars": "766",
    "packages": "213"
   }
  },
@@ -73,7 +73,7 @@
      "text": "FIPS 203 ML-KEM for Rust. Pure Rust, no_std, ACVP 180/180 and KyberSlash-clean.",
      "url": "https://github.com/sebastienrousseau/kyberlib",
      "stars": 49,
-     "downloads": 10302
+     "downloads": 10304
     },
     {
      "name": "crypto-service",
@@ -81,7 +81,7 @@
      "text": "50+ classical and post-quantum algorithms, including ML-KEM, ML-DSA and SLH-DSA.",
      "url": "https://github.com/sebastienrousseau/crypto-service",
      "stars": 9,
-     "downloads": 82408
+     "downloads": 82428
     },
     {
      "name": "hsh",
@@ -89,7 +89,7 @@
      "text": "Multi-algorithm password hashing with a typed policy, PHC storage and auto-rehash on drift.",
      "url": "https://github.com/sebastienrousseau/hsh",
      "stars": 22,
-     "downloads": 14825
+     "downloads": 14831
     },
     {
      "name": "passmcp",
@@ -114,15 +114,15 @@
      "text": "Secure-by-default static sites with WCAG 2.2 AA validation and CSP and SRI hardening.",
      "url": "https://github.com/sebastienrousseau/static-site-generator",
      "stars": 61,
-     "downloads": 61946
+     "downloads": 61961
     },
     {
      "name": "noyalib",
      "lang": "Rust",
      "text": "YAML 1.2 for Rust: zero unsafe, full serde, lossless CST editing and JSON Schema.",
      "url": "https://github.com/sebastienrousseau/noyalib",
-     "stars": 13,
-     "downloads": 1678927
+     "stars": 14,
+     "downloads": 1680663
     },
     {
      "name": "rlg",
@@ -130,7 +130,7 @@
      "text": "Near-lock-free structured logging with OTLP export and a built-in MCP server.",
      "url": "https://github.com/sebastienrousseau/rlg",
      "stars": 6,
-     "downloads": 139294
+     "downloads": 139297
     },
     {
      "name": "libmake",
