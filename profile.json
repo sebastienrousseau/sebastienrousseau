@@ -5,8 +5,8 @@
  "site": "https://sebastienrousseau.com",
  "github": "https://github.com/sebastienrousseau",
  "numbers": {
-  "all_time_downloads": 55296713,
-  "recent_downloads": 2510539,
+  "all_time_downloads": 55309213,
+  "recent_downloads": 2521962,
   "github_stars": 765,
   "packages": 213,
   "window_days": 30,
@@ -81,7 +81,7 @@
      "text": "50+ classical and post-quantum algorithms, including ML-KEM, ML-DSA and SLH-DSA.",
      "url": "https://github.com/sebastienrousseau/crypto-service",
      "stars": 9,
-     "downloads": 82170
+     "downloads": 82408
     },
     {
      "name": "hsh",
@@ -89,7 +89,7 @@
      "text": "Multi-algorithm password hashing with a typed policy, PHC storage and auto-rehash on drift.",
      "url": "https://github.com/sebastienrousseau/hsh",
      "stars": 22,
-     "downloads": 14823
+     "downloads": 14825
     },
     {
      "name": "passmcp",
@@ -114,7 +114,7 @@
      "text": "Secure-by-default static sites with WCAG 2.2 AA validation and CSP and SRI hardening.",
      "url": "https://github.com/sebastienrousseau/static-site-generator",
      "stars": 61,
-     "downloads": 61940
+     "downloads": 61946
     },
     {
      "name": "noyalib",
@@ -122,7 +122,7 @@
      "text": "YAML 1.2 for Rust: zero unsafe, full serde, lossless CST editing and JSON Schema.",
      "url": "https://github.com/sebastienrousseau/noyalib",
      "stars": 13,
-     "downloads": 1676904
+     "downloads": 1678927
     },
     {
      "name": "rlg",
@@ -130,7 +130,7 @@
      "text": "Near-lock-free structured logging with OTLP export and a built-in MCP server.",
      "url": "https://github.com/sebastienrousseau/rlg",
      "stars": 6,
-     "downloads": 138459
+     "downloads": 139294
     },
     {
      "name": "libmake",
@@ -138,7 +138,7 @@
      "text": "A code generator that removes the repetitive work of building high-quality Rust libraries.",
      "url": "https://github.com/sebastienrousseau/libmake",
      "stars": 30,
-     "downloads": 30987
+     "downloads": 30988
     }
    ]
   },
@@ -163,7 +163,7 @@
      "text": "A multi-tenant, AI-native CDN you can read end to end and deploy yourself.",
      "url": "https://github.com/sebastienrousseau/cloudcdn.pro",
      "stars": 6,
-     "downloads": 297
+     "downloads": 298
     },
     {
      "name": "dotfiles",
@@ -186,6 +186,13 @@
  ],
  "articles": [
   {
+   "title": "Spot-Checking Cloud AI: Faster Proofs of Inference, Weaker Guarantees",
+   "topic": "APPLIED AI",
+   "date": "2 December 2026",
+   "published": "2026-12-02",
+   "url": "https://sebastienrousseau.com/2026-12-02-spot-checking-cloud-ai-inference/"
+  },
+  {
    "title": "948 Linux Privilege Escalations for $1.2M: What the AI Pipeline Cost",
    "topic": "INFRA & CRYPTOGRAPHY",
    "date": "1 December 2026",
@@ -198,13 +205,6 @@
    "date": "30 November 2026",
    "published": "2026-11-30",
    "url": "https://sebastienrousseau.com/2026-11-30-treasury-corridor-by-corridor/"
-  },
-  {
-   "title": "From Vulnerability Lists to Exposure Management: UK Regulators on AI",
-   "topic": "APPLIED AI",
-   "date": "29 November 2026",
-   "published": "2026-11-29",
-   "url": "https://sebastienrousseau.com/2026-11-29-uk-regulators-ai-cyber-exposure-management/"
   }
  ],
  "links": [
