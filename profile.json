@@ -5,8 +5,8 @@
  "site": "https://sebastienrousseau.com",
  "github": "https://github.com/sebastienrousseau",
  "numbers": {
-  "all_time_downloads": 55276475,
-  "recent_downloads": 2482983,
+  "all_time_downloads": 55278691,
+  "recent_downloads": 2494919,
   "github_stars": 764,
   "packages": 213,
   "window_days": 30,
@@ -81,7 +81,7 @@
      "text": "50+ classical and post-quantum algorithms, including ML-KEM, ML-DSA and SLH-DSA.",
      "url": "https://github.com/sebastienrousseau/crypto-service",
      "stars": 9,
-     "downloads": 80601
+     "downloads": 82170
     },
     {
      "name": "hsh",
@@ -171,7 +171,7 @@
      "text": "A cross-platform workstation control plane on chezmoi, with adaptive themes and AI CLI workflows.",
      "url": "https://github.com/sebastienrousseau/dotfiles",
      "stars": 84,
-     "downloads": 18054
+     "downloads": 18311
     },
     {
      "name": "jspassgen",
@@ -179,7 +179,7 @@
      "text": "A fast, open-source password generator built on a zero-dependency hexagonal core.",
      "url": "https://github.com/sebastienrousseau/jspassgen",
      "stars": 26,
-     "downloads": 1644
+     "downloads": 1672
     }
    ]
   }
