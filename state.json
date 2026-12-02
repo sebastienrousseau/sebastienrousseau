@@ -172,9 +172,9 @@
    "as_of": "2026-12-02",
    "closed": 3378,
    "closed_through": "2026-10-30",
-   "recent": 594,
+   "recent": 616,
    "repo": "crypto-service",
-   "total": 4031
+   "total": 4053
   },
   "@sebastienrousseau/crypto-sdk": {
    "as_of": "2026-12-02",
@@ -617,7 +617,7 @@
   "crates": {
    "as_of": "2026-12-02",
    "value": {
-    "all_time": 54533429,
+    "all_time": 54534225,
     "by": {
      "agtmls-cli": {
       "all_time": 40,
@@ -652,11 +652,11 @@
       "repo": "crypto-service-sdk-rust"
      },
      "dtt": {
-      "all_time": 153804,
+      "all_time": 153864,
       "repo": "dtt"
      },
      "euxis-commons": {
-      "all_time": 32458,
+      "all_time": 32459,
       "repo": "commons"
      },
      "frontmatter-gen": {
@@ -684,11 +684,11 @@
       "repo": "hsh"
      },
      "html-generator": {
-      "all_time": 30402,
+      "all_time": 30407,
       "repo": "html-generator"
      },
      "http-handle": {
-      "all_time": 25389,
+      "all_time": 25394,
       "repo": "http-handle"
      },
      "idk": {
@@ -708,7 +708,7 @@
       "repo": "kyberlib"
      },
      "langweave": {
-      "all_time": 20097,
+      "all_time": 20102,
       "repo": "langweave"
      },
      "libmake": {
@@ -716,7 +716,7 @@
       "repo": "libmake"
      },
      "libyml": {
-      "all_time": 25436210,
+      "all_time": 25436246,
       "repo": "libyml"
      },
      "mcp-serve": {
@@ -728,23 +728,27 @@
       "repo": "mini-functions"
      },
      "mdx-gen": {
-      "all_time": 27757,
+      "all_time": 27762,
       "repo": "mdx-gen"
      },
      "metadata-gen": {
-      "all_time": 21631,
+      "all_time": 21636,
       "repo": "metadata-gen"
      },
      "mini-functions": {
       "all_time": 12542,
       "repo": "mini-functions"
      },
+     "nalufx-engine": {
+      "all_time": 0,
+      "repo": "nalufx"
+     },
      "noya-cli": {
       "all_time": 911,
       "repo": "noya-cli"
      },
      "noyalib": {
-      "all_time": 1680663,
+      "all_time": 1681106,
       "repo": "noyalib"
      },
      "noyalib-lsp": {
@@ -756,7 +760,7 @@
       "repo": "noyalib-mcp"
      },
      "noyalib-serde-yaml": {
-      "all_time": 62623,
+      "all_time": 62628,
       "repo": "noyalib-serde-yaml"
      },
      "noyalib-wasm": {
@@ -812,7 +816,7 @@
       "repo": "qrc"
      },
      "rlg": {
-      "all_time": 134252,
+      "all_time": 134328,
       "repo": "rlg"
      },
      "rlg-cli": {
@@ -856,31 +860,31 @@
       "repo": "rlg"
      },
      "rss-gen": {
-      "all_time": 27850,
+      "all_time": 27856,
       "repo": "rssgen"
      },
      "serde_yml": {
-      "all_time": 26391095,
+      "all_time": 26391124,
       "repo": "serde_yml"
      },
      "sitemap-gen": {
-      "all_time": 20519,
+      "all_time": 20524,
       "repo": "sitemap-gen"
      },
      "ssg": {
-      "all_time": 42903,
+      "all_time": 42908,
       "repo": "static-site-generator"
      },
      "ssg-a11y": {
-      "all_time": 3006,
+      "all_time": 3011,
       "repo": "static-site-generator"
      },
      "ssg-core": {
-      "all_time": 3489,
+      "all_time": 3494,
       "repo": "static-site-generator"
      },
      "ssg-i18n": {
-      "all_time": 2140,
+      "all_time": 2145,
       "repo": "static-site-generator"
      },
      "ssg-mcp": {
@@ -892,19 +896,19 @@
       "repo": "static-site-generator"
      },
      "ssg-rpc-macro": {
-      "all_time": 3554,
+      "all_time": 3559,
       "repo": "static-site-generator"
      },
      "ssg-search": {
-      "all_time": 3272,
+      "all_time": 3277,
       "repo": "static-site-generator"
      },
      "staticdatagen": {
-      "all_time": 20329,
+      "all_time": 20334,
       "repo": "staticdatagen"
      },
      "staticweaver": {
-      "all_time": 20358,
+      "all_time": 20363,
       "repo": "staticweaver"
      },
      "staticweaver-async": {
@@ -968,7 +972,7 @@
       "repo": "tunnelward"
      },
      "vrd": {
-      "all_time": 151324,
+      "all_time": 151394,
       "repo": "vrd"
      },
      "wiserone": {
@@ -984,8 +988,8 @@
       "repo": "xtasks"
      }
     },
-    "packages": 91,
-    "recent": 2328886
+    "packages": 92,
+    "recent": 2339005
    }
   },
   "github": {
@@ -1259,7 +1263,7 @@
   "npm": {
    "as_of": "2026-12-02",
    "value": {
-    "all_time": 244729,
+    "all_time": 244751,
     "by": {
      "@sebastienrousseau/agtmls-wasm": {
       "all_time": 882,
@@ -1346,7 +1350,7 @@
       "repo": "crypto-service"
      },
      "@sebastienrousseau/crypto-react": {
-      "all_time": 4031,
+      "all_time": 4053,
       "repo": "crypto-service"
      },
      "@sebastienrousseau/crypto-sdk": {
@@ -1555,7 +1559,7 @@
      }
     },
     "packages": 73,
-    "recent": 68984
+    "recent": 69006
    }
   },
   "pypi": {
