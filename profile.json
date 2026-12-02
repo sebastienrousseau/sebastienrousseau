@@ -5,16 +5,16 @@
  "site": "https://sebastienrousseau.com",
  "github": "https://github.com/sebastienrousseau",
  "numbers": {
-  "all_time_downloads": 55296576,
-  "recent_downloads": 2502080,
-  "github_stars": 764,
+  "all_time_downloads": 55296713,
+  "recent_downloads": 2510539,
+  "github_stars": 765,
   "packages": 213,
   "window_days": 30,
-  "as_of": "2026-12-01",
+  "as_of": "2026-12-02",
   "display": {
    "all_time_downloads": "55.3M",
    "recent_downloads": "2.5M",
-   "github_stars": "764",
+   "github_stars": "765",
    "packages": "213"
   }
  },
@@ -72,7 +72,7 @@
      "lang": "Rust",
      "text": "FIPS 203 ML-KEM for Rust. Pure Rust, no_std, ACVP 180/180 and KyberSlash-clean.",
      "url": "https://github.com/sebastienrousseau/kyberlib",
-     "stars": 48,
+     "stars": 49,
      "downloads": 10302
     },
     {
