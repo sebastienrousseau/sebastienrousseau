@@ -591,6 +591,13 @@
    "value": {
     "items": [
      {
+      "date": "3 December 2026",
+      "published": "2026-12-03",
+      "title": "Nobody Owns Agent Security: Inside a 9,720-Cell MCP Tool-Poisoning Measurement",
+      "topic": "APPLIED AI",
+      "url": "https://sebastienrousseau.com/2026-12-03-mcp-tool-poisoning-nobody-owns-agent-security/"
+     },
+     {
       "date": "2 December 2026",
       "published": "2026-12-02",
       "title": "Spot-Checking Cloud AI: Faster Proofs of Inference, Weaker Guarantees",
@@ -603,13 +610,6 @@
       "title": "948 Linux Privilege Escalations for $1.2M: What the AI Pipeline Cost",
       "topic": "INFRA & CRYPTOGRAPHY",
       "url": "https://sebastienrousseau.com/2026-12-01-ai-linux-privilege-escalation-pipeline-cost/"
-     },
-     {
-      "date": "30 November 2026",
-      "published": "2026-11-30",
-      "title": "Treasury Is Going Corridor by Corridor, Not One Global Model",
-      "topic": "APPLIED AI",
-      "url": "https://sebastienrousseau.com/2026-11-30-treasury-corridor-by-corridor/"
      }
     ]
    }
@@ -989,7 +989,7 @@
      }
     },
     "packages": 92,
-    "recent": 2324554
+    "recent": 2336075
    }
   },
   "github": {

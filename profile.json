@@ -6,7 +6,7 @@
  "github": "https://github.com/sebastienrousseau",
  "numbers": {
   "all_time_downloads": 55411650,
-  "recent_downloads": 2530827,
+  "recent_downloads": 2542348,
   "github_stars": 766,
   "packages": 214,
   "window_days": 30,
@@ -186,6 +186,13 @@
  ],
  "articles": [
   {
+   "title": "Nobody Owns Agent Security: Inside a 9,720-Cell MCP Tool-Poisoning Measurement",
+   "topic": "APPLIED AI",
+   "date": "3 December 2026",
+   "published": "2026-12-03",
+   "url": "https://sebastienrousseau.com/2026-12-03-mcp-tool-poisoning-nobody-owns-agent-security/"
+  },
+  {
    "title": "Spot-Checking Cloud AI: Faster Proofs of Inference, Weaker Guarantees",
    "topic": "APPLIED AI",
    "date": "2 December 2026",
@@ -198,13 +205,6 @@
    "date": "1 December 2026",
    "published": "2026-12-01",
    "url": "https://sebastienrousseau.com/2026-12-01-ai-linux-privilege-escalation-pipeline-cost/"
-  },
-  {
-   "title": "Treasury Is Going Corridor by Corridor, Not One Global Model",
-   "topic": "APPLIED AI",
-   "date": "30 November 2026",
-   "published": "2026-11-30",
-   "url": "https://sebastienrousseau.com/2026-11-30-treasury-corridor-by-corridor/"
   }
  ],
  "links": [
