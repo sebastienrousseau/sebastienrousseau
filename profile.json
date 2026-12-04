@@ -5,16 +5,16 @@
  "site": "https://sebastienrousseau.com",
  "github": "https://github.com/sebastienrousseau",
  "numbers": {
-  "all_time_downloads": 55492847,
-  "recent_downloads": 2507375,
-  "github_stars": 766,
+  "all_time_downloads": 55493360,
+  "recent_downloads": 2518299,
+  "github_stars": 767,
   "packages": 214,
   "window_days": 30,
   "as_of": "2026-12-04",
   "display": {
    "all_time_downloads": "55.5M",
    "recent_downloads": "2.5M",
-   "github_stars": "766",
+   "github_stars": "767",
    "packages": "214"
   }
  },
@@ -47,7 +47,7 @@
      "lang": "Python",
      "text": "Parse CAMT, MT940, OFX, CSV and PDF bank statements into one unified transaction model.",
      "url": "https://github.com/sebastienrousseau/bankstatementparser",
-     "stars": 66,
+     "stars": 67,
      "downloads": 44348
     },
     {
@@ -81,7 +81,7 @@
      "text": "50+ classical and post-quantum algorithms, including ML-KEM, ML-DSA and SLH-DSA.",
      "url": "https://github.com/sebastienrousseau/crypto-service",
      "stars": 9,
-     "downloads": 82893
+     "downloads": 83139
     },
     {
      "name": "hsh",
@@ -163,7 +163,7 @@
      "text": "A multi-tenant, AI-native CDN you can read end to end and deploy yourself.",
      "url": "https://github.com/sebastienrousseau/cloudcdn.pro",
      "stars": 6,
-     "downloads": 586
+     "downloads": 609
     },
     {
      "name": "dotfiles",
