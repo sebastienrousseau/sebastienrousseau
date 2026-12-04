@@ -5,16 +5,16 @@
  "site": "https://sebastienrousseau.com",
  "github": "https://github.com/sebastienrousseau",
  "numbers": {
-  "all_time_downloads": 55466908,
-  "recent_downloads": 2496942,
-  "github_stars": 767,
+  "all_time_downloads": 55492847,
+  "recent_downloads": 2507375,
+  "github_stars": 766,
   "packages": 214,
   "window_days": 30,
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "display": {
    "all_time_downloads": "55.5M",
    "recent_downloads": "2.5M",
-   "github_stars": "767",
+   "github_stars": "766",
    "packages": "214"
   }
  },
@@ -31,7 +31,7 @@
      "lang": "Python",
      "text": "Generate and validate ISO 20022 pain.001 payment files from CSV, SQLite, JSON or Parquet.",
      "url": "https://github.com/sebastienrousseau/pain001",
-     "stars": 50,
+     "stars": 49,
      "downloads": 102112
     },
     {
@@ -73,7 +73,7 @@
      "text": "FIPS 203 ML-KEM for Rust. Pure Rust, no_std, ACVP 180/180 and KyberSlash-clean.",
      "url": "https://github.com/sebastienrousseau/kyberlib",
      "stars": 49,
-     "downloads": 10309
+     "downloads": 10313
     },
     {
      "name": "crypto-service",
@@ -114,7 +114,7 @@
      "text": "Secure-by-default static sites with WCAG 2.2 AA validation and CSP and SRI hardening.",
      "url": "https://github.com/sebastienrousseau/static-site-generator",
      "stars": 61,
-     "downloads": 62477
+     "downloads": 62507
     },
     {
      "name": "noyalib",
@@ -122,7 +122,7 @@
      "text": "YAML 1.2 for Rust: zero unsafe, full serde, lossless CST editing and JSON Schema.",
      "url": "https://github.com/sebastienrousseau/noyalib",
      "stars": 14,
-     "downloads": 1713228
+     "downloads": 1717919
     },
     {
      "name": "rlg",
@@ -130,7 +130,7 @@
      "text": "Near-lock-free structured logging with OTLP export and a built-in MCP server.",
      "url": "https://github.com/sebastienrousseau/rlg",
      "stars": 6,
-     "downloads": 141275
+     "downloads": 141445
     },
     {
      "name": "libmake",

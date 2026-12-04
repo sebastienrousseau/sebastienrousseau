@@ -489,100 +489,100 @@
    "total": 816
   },
   "@sebastienrousseau/shell-config": {
-   "as_of": "2026-12-03",
-   "closed": 350,
-   "closed_through": "2026-10-31",
+   "as_of": "2026-12-04",
+   "closed": 352,
+   "closed_through": "2026-11-01",
    "recent": 225,
    "repo": "shell-config",
-   "total": 579
+   "total": 581
   },
   "@sebastienrousseau/sine-wave-generator": {
-   "as_of": "2026-12-03",
-   "closed": 823,
-   "closed_through": "2026-10-31",
+   "as_of": "2026-12-04",
+   "closed": 831,
+   "closed_through": "2026-11-01",
    "recent": 38,
    "repo": "sine-wave-generator",
    "total": 870
   },
   "@sebastienrousseau/size-limit-config": {
-   "as_of": "2026-12-03",
-   "closed": 691,
-   "closed_through": "2026-10-31",
-   "recent": 1121,
+   "as_of": "2026-12-04",
+   "closed": 704,
+   "closed_through": "2026-11-01",
+   "recent": 1127,
    "repo": "size-limit-config",
-   "total": 1870
+   "total": 1877
   },
   "@sebastienrousseau/skeletonic-stylus": {
-   "as_of": "2026-12-03",
-   "closed": 3866,
-   "closed_through": "2026-10-31",
-   "recent": 228,
+   "as_of": "2026-12-04",
+   "closed": 3906,
+   "closed_through": "2026-11-01",
+   "recent": 376,
    "repo": "skeletonic-stylus",
-   "total": 4146
+   "total": 4303
   },
   "@sebastienrousseau/sql-config": {
-   "as_of": "2026-12-03",
-   "closed": 336,
-   "closed_through": "2026-10-31",
-   "recent": 226,
+   "as_of": "2026-12-04",
+   "closed": 339,
+   "closed_through": "2026-11-01",
+   "recent": 225,
    "repo": "sql-config",
-   "total": 568
+   "total": 571
   },
   "@sebastienrousseau/stratos": {
-   "as_of": "2026-12-03",
-   "closed": 457,
-   "closed_through": "2026-10-31",
-   "recent": 40,
+   "as_of": "2026-12-04",
+   "closed": 461,
+   "closed_through": "2026-11-01",
+   "recent": 39,
    "repo": "stratos",
-   "total": 506
+   "total": 510
   },
   "@sebastienrousseau/stylelint-config": {
-   "as_of": "2026-12-03",
-   "closed": 706,
-   "closed_through": "2026-10-31",
-   "recent": 1127,
+   "as_of": "2026-12-04",
+   "closed": 718,
+   "closed_through": "2026-11-01",
+   "recent": 1124,
    "repo": "stylelint-config",
    "total": 1892
   },
   "@sebastienrousseau/swift-config": {
-   "as_of": "2026-12-03",
-   "closed": 326,
-   "closed_through": "2026-10-31",
-   "recent": 233,
+   "as_of": "2026-12-04",
+   "closed": 328,
+   "closed_through": "2026-11-01",
+   "recent": 237,
    "repo": "swift-config",
-   "total": 563
+   "total": 569
   },
   "@sebastienrousseau/tailwindcss-config": {
-   "as_of": "2026-12-03",
-   "closed": 695,
-   "closed_through": "2026-10-31",
-   "recent": 1141,
+   "as_of": "2026-12-04",
+   "closed": 707,
+   "closed_through": "2026-11-01",
+   "recent": 1147,
    "repo": "tailwindcss-config",
-   "total": 1892
+   "total": 1899
   },
   "@sebastienrousseau/tsconfig-config": {
-   "as_of": "2026-12-03",
-   "closed": 696,
-   "closed_through": "2026-10-31",
-   "recent": 1138,
+   "as_of": "2026-12-04",
+   "closed": 709,
+   "closed_through": "2026-11-01",
+   "recent": 1141,
    "repo": "tsconfig-config",
-   "total": 1892
+   "total": 1898
   },
   "@sebastienrousseau/vitest-config": {
-   "as_of": "2026-12-03",
-   "closed": 703,
-   "closed_through": "2026-10-31",
-   "recent": 1140,
+   "as_of": "2026-12-04",
+   "closed": 716,
+   "closed_through": "2026-11-01",
+   "recent": 1139,
    "repo": "vitest-config",
-   "total": 1902
+   "total": 1904
   },
   "@sebastienrousseau/zig-config": {
-   "as_of": "2026-12-03",
-   "closed": 321,
-   "closed_through": "2026-10-31",
-   "recent": 239,
+   "as_of": "2026-12-04",
+   "closed": 324,
+   "closed_through": "2026-11-01",
+   "recent": 238,
    "repo": "zig-config",
-   "total": 566
+   "total": 568
   }
  },
  "sources": {
@@ -617,7 +617,7 @@
   "crates": {
    "as_of": "2026-12-04",
    "value": {
-    "all_time": 54672935,
+    "all_time": 54698678,
     "by": {
      "agtmls-cli": {
       "all_time": 40,
@@ -652,15 +652,15 @@
       "repo": "crypto-service-sdk-rust"
      },
      "dtt": {
-      "all_time": 154487,
+      "all_time": 154655,
       "repo": "dtt"
      },
      "euxis-commons": {
-      "all_time": 33091,
+      "all_time": 33334,
       "repo": "commons"
      },
      "frontmatter-gen": {
-      "all_time": 34198,
+      "all_time": 34271,
       "repo": "frontmatter-gen"
      },
      "hsh": {
@@ -684,11 +684,11 @@
       "repo": "hsh"
      },
      "html-generator": {
-      "all_time": 30516,
+      "all_time": 30604,
       "repo": "html-generator"
      },
      "http-handle": {
-      "all_time": 25502,
+      "all_time": 25586,
       "repo": "http-handle"
      },
      "idk": {
@@ -700,7 +700,7 @@
       "repo": "jspassgen-sdk-rust"
      },
      "kyberlib": {
-      "all_time": 10250,
+      "all_time": 10254,
       "repo": "kyberlib"
      },
      "kyberlib-wasm": {
@@ -708,7 +708,7 @@
       "repo": "kyberlib"
      },
      "langweave": {
-      "all_time": 20206,
+      "all_time": 20292,
       "repo": "langweave"
      },
      "libmake": {
@@ -716,7 +716,7 @@
       "repo": "libmake"
      },
      "libyml": {
-      "all_time": 25479137,
+      "all_time": 25487893,
       "repo": "libyml"
      },
      "mcp-serve": {
@@ -728,11 +728,11 @@
       "repo": "mini-functions"
      },
      "mdx-gen": {
-      "all_time": 27873,
+      "all_time": 27967,
       "repo": "mdx-gen"
      },
      "metadata-gen": {
-      "all_time": 21747,
+      "all_time": 21835,
       "repo": "metadata-gen"
      },
      "mini-functions": {
@@ -740,7 +740,7 @@
       "repo": "mini-functions"
      },
      "nalufx-engine": {
-      "all_time": 25,
+      "all_time": 27,
       "repo": "nalufx"
      },
      "noya-cli": {
@@ -748,7 +748,7 @@
       "repo": "noya-cli"
      },
      "noyalib": {
-      "all_time": 1713228,
+      "all_time": 1717919,
       "repo": "noyalib"
      },
      "noyalib-lsp": {
@@ -760,7 +760,7 @@
       "repo": "noyalib-mcp"
      },
      "noyalib-serde-yaml": {
-      "all_time": 63834,
+      "all_time": 63913,
       "repo": "noyalib-serde-yaml"
      },
      "noyalib-wasm": {
@@ -772,7 +772,7 @@
       "repo": "nucleusflow"
      },
      "oxml": {
-      "all_time": 12329,
+      "all_time": 12456,
       "repo": "oxml"
      },
      "oxml-cli": {
@@ -780,7 +780,7 @@
       "repo": "oxml-cli"
      },
      "oxml-json": {
-      "all_time": 1058,
+      "all_time": 1060,
       "repo": "oxml-json"
      },
      "oxml-lsp": {
@@ -800,11 +800,11 @@
       "repo": "pain"
      },
      "pain001-sdk": {
-      "all_time": 60,
+      "all_time": 62,
       "repo": "pain001-sdk-rust"
      },
      "petitcarnets": {
-      "all_time": 1233,
+      "all_time": 1256,
       "repo": "petitcarnets"
      },
      "psph": {
@@ -816,7 +816,7 @@
       "repo": "qrc"
      },
      "rlg": {
-      "all_time": 135231,
+      "all_time": 135327,
       "repo": "rlg"
      },
      "rlg-cli": {
@@ -824,7 +824,7 @@
       "repo": "rlg"
      },
      "rlg-core": {
-      "all_time": 650,
+      "all_time": 676,
       "repo": "rlg"
      },
      "rlg-ebpf": {
@@ -836,11 +836,11 @@
       "repo": "rlg"
      },
      "rlg-otlp": {
-      "all_time": 1539,
+      "all_time": 1563,
       "repo": "rlg"
      },
      "rlg-redact": {
-      "all_time": 1541,
+      "all_time": 1565,
       "repo": "rlg"
      },
      "rlg-report": {
@@ -860,31 +860,31 @@
       "repo": "rlg"
      },
      "rss-gen": {
-      "all_time": 27964,
+      "all_time": 28050,
       "repo": "rssgen"
      },
      "serde_yml": {
-      "all_time": 26445998,
+      "all_time": 26456495,
       "repo": "serde_yml"
      },
      "sitemap-gen": {
-      "all_time": 20637,
+      "all_time": 20724,
       "repo": "sitemap-gen"
      },
      "ssg": {
-      "all_time": 42979,
+      "all_time": 42983,
       "repo": "static-site-generator"
      },
      "ssg-a11y": {
-      "all_time": 3080,
+      "all_time": 3084,
       "repo": "static-site-generator"
      },
      "ssg-core": {
-      "all_time": 3563,
+      "all_time": 3567,
       "repo": "static-site-generator"
      },
      "ssg-i18n": {
-      "all_time": 2212,
+      "all_time": 2218,
       "repo": "static-site-generator"
      },
      "ssg-mcp": {
@@ -892,23 +892,23 @@
       "repo": "static-site-generator"
      },
      "ssg-rpc": {
-      "all_time": 3455,
+      "all_time": 3459,
       "repo": "static-site-generator"
      },
      "ssg-rpc-macro": {
-      "all_time": 3627,
+      "all_time": 3631,
       "repo": "static-site-generator"
      },
      "ssg-search": {
-      "all_time": 3345,
+      "all_time": 3349,
       "repo": "static-site-generator"
      },
      "staticdatagen": {
-      "all_time": 20442,
+      "all_time": 20511,
       "repo": "staticdatagen"
      },
      "staticweaver": {
-      "all_time": 20463,
+      "all_time": 20548,
       "repo": "staticweaver"
      },
      "staticweaver-async": {
@@ -928,51 +928,51 @@
       "repo": "tunnelward"
      },
      "tunnelward-attest": {
-      "all_time": 153,
+      "all_time": 154,
       "repo": "tunnelward"
      },
      "tunnelward-audit": {
-      "all_time": 255,
+      "all_time": 256,
       "repo": "tunnelward"
      },
      "tunnelward-conformance": {
-      "all_time": 91,
+      "all_time": 92,
       "repo": "tunnelward"
      },
      "tunnelward-connector": {
-      "all_time": 269,
+      "all_time": 270,
       "repo": "tunnelward"
      },
      "tunnelward-crypto": {
-      "all_time": 508,
+      "all_time": 509,
       "repo": "tunnelward"
      },
      "tunnelward-gateway": {
-      "all_time": 248,
+      "all_time": 249,
       "repo": "tunnelward"
      },
      "tunnelward-identity": {
-      "all_time": 293,
+      "all_time": 294,
       "repo": "tunnelward"
      },
      "tunnelward-mcp": {
-      "all_time": 321,
+      "all_time": 322,
       "repo": "tunnelward"
      },
      "tunnelward-policy": {
-      "all_time": 233,
+      "all_time": 234,
       "repo": "tunnelward"
      },
      "tunnelward-proto": {
-      "all_time": 490,
+      "all_time": 491,
       "repo": "tunnelward"
      },
      "tunnelward-risk": {
-      "all_time": 131,
+      "all_time": 132,
       "repo": "tunnelward"
      },
      "vrd": {
-      "all_time": 151992,
+      "all_time": 152063,
       "repo": "vrd"
      },
      "wiserone": {
@@ -980,16 +980,16 @@
       "repo": "wiserone"
      },
      "xmlschema": {
-      "all_time": 6122,
+      "all_time": 6127,
       "repo": "xmlschema"
      },
      "xtasks": {
-      "all_time": 31996,
+      "all_time": 32018,
       "repo": "xtasks"
      }
     },
     "packages": 92,
-    "recent": 2289538
+    "recent": 2299811
    }
   },
   "github": {
@@ -1160,7 +1160,7 @@
      "pacs008-mcp": 1,
      "pacs008.github.io": 0,
      "pain": 3,
-     "pain001": 50,
+     "pain001": 49,
      "pain001-fast": 1,
      "pain001-loader-mt101": 1,
      "pain001-loader-xlsx": 1,
@@ -1257,13 +1257,13 @@
      "zig-config": 0,
      "zwift": 0
     },
-    "stars": 767
+    "stars": 766
    }
   },
   "npm": {
-   "as_of": "2026-12-03",
+   "as_of": "2026-12-04",
    "value": {
-    "all_time": 247157,
+    "all_time": 247353,
     "by": {
      "@sebastienrousseau/agtmls-wasm": {
       "all_time": 883,
@@ -1510,7 +1510,7 @@
       "repo": "semantic-release-config"
      },
      "@sebastienrousseau/shell-config": {
-      "all_time": 579,
+      "all_time": 581,
       "repo": "shell-config"
      },
      "@sebastienrousseau/sine-wave-generator": {
@@ -1518,19 +1518,19 @@
       "repo": "sine-wave-generator"
      },
      "@sebastienrousseau/size-limit-config": {
-      "all_time": 1870,
+      "all_time": 1877,
       "repo": "size-limit-config"
      },
      "@sebastienrousseau/skeletonic-stylus": {
-      "all_time": 4146,
+      "all_time": 4303,
       "repo": "skeletonic-stylus"
      },
      "@sebastienrousseau/sql-config": {
-      "all_time": 568,
+      "all_time": 571,
       "repo": "sql-config"
      },
      "@sebastienrousseau/stratos": {
-      "all_time": 506,
+      "all_time": 510,
       "repo": "stratos"
      },
      "@sebastienrousseau/stylelint-config": {
@@ -1538,28 +1538,28 @@
       "repo": "stylelint-config"
      },
      "@sebastienrousseau/swift-config": {
-      "all_time": 563,
+      "all_time": 569,
       "repo": "swift-config"
      },
      "@sebastienrousseau/tailwindcss-config": {
-      "all_time": 1892,
+      "all_time": 1899,
       "repo": "tailwindcss-config"
      },
      "@sebastienrousseau/tsconfig-config": {
-      "all_time": 1892,
+      "all_time": 1898,
       "repo": "tsconfig-config"
      },
      "@sebastienrousseau/vitest-config": {
-      "all_time": 1902,
+      "all_time": 1904,
       "repo": "vitest-config"
      },
      "@sebastienrousseau/zig-config": {
-      "all_time": 566,
+      "all_time": 568,
       "repo": "zig-config"
      }
     },
     "packages": 73,
-    "recent": 68513
+    "recent": 68673
    }
   },
   "pypi": {
