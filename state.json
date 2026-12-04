@@ -617,14 +617,14 @@
   "crates": {
    "as_of": "2026-12-04",
    "value": {
-    "all_time": 54719360,
+    "all_time": 54740871,
     "by": {
      "agtmls-cli": {
       "all_time": 40,
       "repo": "agtmls-core"
      },
      "agtmls-core": {
-      "all_time": 198,
+      "all_time": 200,
       "repo": "agtmls-core"
      },
      "agtmls-lsp": {
@@ -652,15 +652,15 @@
       "repo": "crypto-service-sdk-rust"
      },
      "dtt": {
-      "all_time": 154769,
+      "all_time": 154938,
       "repo": "dtt"
      },
      "euxis-commons": {
-      "all_time": 33505,
+      "all_time": 33699,
       "repo": "commons"
      },
      "frontmatter-gen": {
-      "all_time": 34300,
+      "all_time": 34337,
       "repo": "frontmatter-gen"
      },
      "hsh": {
@@ -684,11 +684,11 @@
       "repo": "hsh"
      },
      "html-generator": {
-      "all_time": 30627,
+      "all_time": 30695,
       "repo": "html-generator"
      },
      "http-handle": {
-      "all_time": 25608,
+      "all_time": 25673,
       "repo": "http-handle"
      },
      "idk": {
@@ -700,7 +700,7 @@
       "repo": "jspassgen-sdk-rust"
      },
      "kyberlib": {
-      "all_time": 10255,
+      "all_time": 10256,
       "repo": "kyberlib"
      },
      "kyberlib-wasm": {
@@ -708,7 +708,7 @@
       "repo": "kyberlib"
      },
      "langweave": {
-      "all_time": 20313,
+      "all_time": 20381,
       "repo": "langweave"
      },
      "libmake": {
@@ -716,7 +716,7 @@
       "repo": "libmake"
      },
      "libyml": {
-      "all_time": 25494619,
+      "all_time": 25501327,
       "repo": "libyml"
      },
      "mcp-serve": {
@@ -728,11 +728,11 @@
       "repo": "mini-functions"
      },
      "mdx-gen": {
-      "all_time": 27991,
+      "all_time": 28080,
       "repo": "mdx-gen"
      },
      "metadata-gen": {
-      "all_time": 21859,
+      "all_time": 21928,
       "repo": "metadata-gen"
      },
      "mini-functions": {
@@ -740,7 +740,7 @@
       "repo": "mini-functions"
      },
      "nalufx-engine": {
-      "all_time": 32,
+      "all_time": 33,
       "repo": "nalufx"
      },
      "noya-cli": {
@@ -748,7 +748,7 @@
       "repo": "noya-cli"
      },
      "noyalib": {
-      "all_time": 1722325,
+      "all_time": 1727305,
       "repo": "noyalib"
      },
      "noyalib-lsp": {
@@ -760,7 +760,7 @@
       "repo": "noyalib-mcp"
      },
      "noyalib-serde-yaml": {
-      "all_time": 64007,
+      "all_time": 64143,
       "repo": "noyalib-serde-yaml"
      },
      "noyalib-wasm": {
@@ -768,11 +768,11 @@
       "repo": "noyalib-wasm"
      },
      "nucleusflow": {
-      "all_time": 1221,
+      "all_time": 1226,
       "repo": "nucleusflow"
      },
      "oxml": {
-      "all_time": 12556,
+      "all_time": 12670,
       "repo": "oxml"
      },
      "oxml-cli": {
@@ -800,11 +800,11 @@
       "repo": "pain"
      },
      "pain001-sdk": {
-      "all_time": 63,
+      "all_time": 67,
       "repo": "pain001-sdk-rust"
      },
      "petitcarnets": {
-      "all_time": 1313,
+      "all_time": 1314,
       "repo": "petitcarnets"
      },
      "psph": {
@@ -812,11 +812,11 @@
       "repo": "mini-functions"
      },
      "qrc": {
-      "all_time": 13075,
+      "all_time": 13079,
       "repo": "qrc"
      },
      "rlg": {
-      "all_time": 135479,
+      "all_time": 135597,
       "repo": "rlg"
      },
      "rlg-cli": {
@@ -824,7 +824,7 @@
       "repo": "rlg"
      },
      "rlg-core": {
-      "all_time": 740,
+      "all_time": 742,
       "repo": "rlg"
      },
      "rlg-ebpf": {
@@ -836,11 +836,11 @@
       "repo": "rlg"
      },
      "rlg-otlp": {
-      "all_time": 1627,
+      "all_time": 1629,
       "repo": "rlg"
      },
      "rlg-redact": {
-      "all_time": 1629,
+      "all_time": 1631,
       "repo": "rlg"
      },
      "rlg-report": {
@@ -860,31 +860,31 @@
       "repo": "rlg"
      },
      "rss-gen": {
-      "all_time": 28074,
+      "all_time": 28142,
       "repo": "rssgen"
      },
      "serde_yml": {
-      "all_time": 26464661,
+      "all_time": 26472890,
       "repo": "serde_yml"
      },
      "sitemap-gen": {
-      "all_time": 20745,
+      "all_time": 20813,
       "repo": "sitemap-gen"
      },
      "ssg": {
-      "all_time": 42993,
+      "all_time": 42996,
       "repo": "static-site-generator"
      },
      "ssg-a11y": {
-      "all_time": 3094,
+      "all_time": 3097,
       "repo": "static-site-generator"
      },
      "ssg-core": {
-      "all_time": 3576,
+      "all_time": 3580,
       "repo": "static-site-generator"
      },
      "ssg-i18n": {
-      "all_time": 2227,
+      "all_time": 2230,
       "repo": "static-site-generator"
      },
      "ssg-mcp": {
@@ -892,23 +892,23 @@
       "repo": "static-site-generator"
      },
      "ssg-rpc": {
-      "all_time": 3468,
+      "all_time": 3472,
       "repo": "static-site-generator"
      },
      "ssg-rpc-macro": {
-      "all_time": 3641,
+      "all_time": 3644,
       "repo": "static-site-generator"
      },
      "ssg-search": {
-      "all_time": 3359,
+      "all_time": 3362,
       "repo": "static-site-generator"
      },
      "staticdatagen": {
-      "all_time": 20532,
+      "all_time": 20569,
       "repo": "staticdatagen"
      },
      "staticweaver": {
-      "all_time": 20569,
+      "all_time": 20637,
       "repo": "staticweaver"
      },
      "staticweaver-async": {
@@ -972,7 +972,7 @@
       "repo": "tunnelward"
      },
      "vrd": {
-      "all_time": 152187,
+      "all_time": 152304,
       "repo": "vrd"
      },
      "wiserone": {
@@ -980,16 +980,16 @@
       "repo": "wiserone"
      },
      "xmlschema": {
-      "all_time": 6141,
+      "all_time": 6162,
       "repo": "xmlschema"
      },
      "xtasks": {
-      "all_time": 32042,
+      "all_time": 32083,
       "repo": "xtasks"
      }
     },
     "packages": 92,
-    "recent": 2331732
+    "recent": 2348529
    }
   },
   "github": {
@@ -1119,6 +1119,10 @@
      "kotlin-config": 0,
      "kotlindev": 0,
      "kyberlib": 49,
+     "kyberlib-c": 0,
+     "kyberlib-cli": 0,
+     "kyberlib-sdk-python": 0,
+     "kyberlib-sdk-typescript": 0,
      "kyberlib.github.io": 1,
      "l90s.github.io": 0,
      "langdev": 0,
