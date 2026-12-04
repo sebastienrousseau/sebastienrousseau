@@ -58,8 +58,9 @@ when an individual is officially representing the community in public spaces.
 ## Enforcement
 
 Instances of abusive, harassing, or otherwise unacceptable behaviour may be
-reported to the maintainer at **<sebastian.rousseau@gmail.com>**. All complaints
-will be reviewed and investigated promptly and fairly.
+reported to the maintainer through
+[GitHub private reporting](https://github.com/sebastienrousseau/sebastienrousseau/security/advisories/new).
+All complaints will be reviewed and investigated promptly and fairly.
 
 The maintainer is obligated to respect the privacy and security of the reporter
 of any incident. Because this project has a single maintainer, a reporter who
