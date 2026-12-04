@@ -5,8 +5,8 @@
  "site": "https://sebastienrousseau.com",
  "github": "https://github.com/sebastienrousseau",
  "numbers": {
-  "all_time_downloads": 55493360,
-  "recent_downloads": 2518299,
+  "all_time_downloads": 55514042,
+  "recent_downloads": 2528464,
   "github_stars": 767,
   "packages": 214,
   "window_days": 30,
@@ -73,7 +73,7 @@
      "text": "FIPS 203 ML-KEM for Rust. Pure Rust, no_std, ACVP 180/180 and KyberSlash-clean.",
      "url": "https://github.com/sebastienrousseau/kyberlib",
      "stars": 49,
-     "downloads": 10313
+     "downloads": 10314
     },
     {
      "name": "crypto-service",
@@ -114,7 +114,7 @@
      "text": "Secure-by-default static sites with WCAG 2.2 AA validation and CSP and SRI hardening.",
      "url": "https://github.com/sebastienrousseau/static-site-generator",
      "stars": 61,
-     "downloads": 62507
+     "downloads": 62574
     },
     {
      "name": "noyalib",
@@ -122,7 +122,7 @@
      "text": "YAML 1.2 for Rust: zero unsafe, full serde, lossless CST editing and JSON Schema.",
      "url": "https://github.com/sebastienrousseau/noyalib",
      "stars": 14,
-     "downloads": 1717919
+     "downloads": 1722325
     },
     {
      "name": "rlg",
@@ -130,7 +130,7 @@
      "text": "Near-lock-free structured logging with OTLP export and a built-in MCP server.",
      "url": "https://github.com/sebastienrousseau/rlg",
      "stars": 6,
-     "downloads": 141445
+     "downloads": 141810
     },
     {
      "name": "libmake",
