@@ -8,7 +8,7 @@ license = "Apache-2.0 OR MIT"
 dependencies = []
 
 [dependency-groups]
-build = ["fonttools==4.68.0", "brotli==1.2.1"]
+build = ["fonttools==4.69.1", "brotli==1.2.1"]
 test = ["pytest==9.2.0", "pytest-cov==7.1.0", "radon==6.0.1"]
 lint = ["ruff==0.17.6", "complexipy==9.0.0", "actionlint-py==1.7.12.25", "radon==6.0.1"]
 audit = ["pip-audit==2.10.1"]
@@ -16,6 +16,10 @@ audit = ["pip-audit==2.10.1"]
 [tool.uv]
 package = false
 default-groups = []
+# A floor for a transitive audit-group dependency (pip-audit pulls in
+# filelock through cachecontrol): 4.2.12 and below carry the advisories
+# pip-audit reports (CVE-2026-144334 and others), fixed in 4.3.0.
+constraint-dependencies = ["filelock>=4.3.0"]
 
 [tool.ruff]
 line-length = 120
