@@ -8,7 +8,7 @@ license = "Apache-2.0 OR MIT"
 dependencies = []
 
 [dependency-groups]
-build = ["fonttools==4.68.0", "brotli==1.2.1"]
+build = ["fonttools==4.69.1", "brotli==1.2.1"]
 test = ["pytest==9.2.0", "pytest-cov==7.1.0", "radon==6.0.1"]
 lint = ["ruff==0.17.6", "complexipy==9.0.0", "actionlint-py==1.7.12.25", "radon==6.0.1"]
 audit = ["pip-audit==2.10.1"]
