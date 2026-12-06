@@ -33,6 +33,14 @@ based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - fonttools, used by the build to subset the fonts, moves from 4.68.0
   to 4.69.1 (Dependabot #40). The regenerated assets are unchanged.
 
+### Security
+
+- The lock moves filelock, which pip-audit (the `audit` group) pulls in
+  through cachecontrol, from 4.2.9 to 4.3.2, and `[tool.uv]` sets a
+  4.3.0 floor so no affected version resolves again. `make audit`
+  reported 30 advisories against 4.2.9 (CVE-2026-144334 among them).
+  The profile build never loads filelock.
+
 ## [0.0.18] - 2026-11-24
 
 ### Changed
