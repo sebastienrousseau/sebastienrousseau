@@ -164,41 +164,41 @@
    "as_of": "2026-12-07",
    "closed": 3442,
    "closed_through": "2026-11-04",
-   "recent": 841,
+   "recent": 853,
    "repo": "crypto-service",
-   "total": 4301
+   "total": 4313
   },
   "@sebastienrousseau/crypto-prisma": {
    "as_of": "2026-12-07",
    "closed": 3322,
    "closed_through": "2026-11-04",
-   "recent": 918,
+   "recent": 932,
    "repo": "crypto-service",
-   "total": 4258
+   "total": 4272
   },
   "@sebastienrousseau/crypto-react": {
    "as_of": "2026-12-07",
    "closed": 3465,
    "closed_through": "2026-11-04",
-   "recent": 842,
+   "recent": 854,
    "repo": "crypto-service",
-   "total": 4342
+   "total": 4354
   },
   "@sebastienrousseau/crypto-sdk": {
    "as_of": "2026-12-07",
    "closed": 3470,
    "closed_through": "2026-11-04",
-   "recent": 855,
+   "recent": 868,
    "repo": "crypto-service",
-   "total": 4348
+   "total": 4361
   },
   "@sebastienrousseau/crypto-server": {
    "as_of": "2026-12-07",
    "closed": 4705,
    "closed_through": "2026-11-04",
-   "recent": 1057,
+   "recent": 1086,
    "repo": "crypto-service",
-   "total": 5815
+   "total": 5844
   },
   "@sebastienrousseau/crypto-testing": {
    "as_of": "2026-12-07",
@@ -1001,7 +1001,7 @@
      }
     },
     "packages": 93,
-    "recent": 2293487
+    "recent": 2305340
    }
   },
   "github": {
@@ -1280,7 +1280,7 @@
   "npm": {
    "as_of": "2026-12-07",
    "value": {
-    "all_time": 262730,
+    "all_time": 262810,
     "by": {
      "@passmcp/sdk": {
       "all_time": 171,
@@ -1363,23 +1363,23 @@
       "repo": "crypto-service"
      },
      "@sebastienrousseau/crypto-middleware": {
-      "all_time": 4301,
+      "all_time": 4313,
       "repo": "crypto-service"
      },
      "@sebastienrousseau/crypto-prisma": {
-      "all_time": 4258,
+      "all_time": 4272,
       "repo": "crypto-service"
      },
      "@sebastienrousseau/crypto-react": {
-      "all_time": 4342,
+      "all_time": 4354,
       "repo": "crypto-service"
      },
      "@sebastienrousseau/crypto-sdk": {
-      "all_time": 4348,
+      "all_time": 4361,
       "repo": "crypto-service"
      },
      "@sebastienrousseau/crypto-server": {
-      "all_time": 5815,
+      "all_time": 5844,
       "repo": "crypto-service"
      },
      "@sebastienrousseau/crypto-testing": {
@@ -1580,7 +1580,7 @@
      }
     },
     "packages": 74,
-    "recent": 81864
+    "recent": 81944
    }
   },
   "pypi": {
