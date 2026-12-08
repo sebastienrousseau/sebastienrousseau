@@ -1001,7 +1001,7 @@
      }
     },
     "packages": 93,
-    "recent": 2345093
+    "recent": 2356494
    }
   },
   "github": {
@@ -1117,7 +1117,7 @@
      "javadev": 0,
      "jsdev": 0,
      "jsdoc-config": 0,
-     "jspassgen": 26,
+     "jspassgen": 27,
      "jspassgen-cli": 0,
      "jspassgen-lsp": 0,
      "jspassgen-mcp": 0,
@@ -1274,7 +1274,7 @@
      "zig-config": 0,
      "zwift": 0
     },
-    "stars": 769
+    "stars": 770
    }
   },
   "npm": {

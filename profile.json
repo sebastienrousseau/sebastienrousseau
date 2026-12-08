@@ -6,15 +6,15 @@
  "github": "https://github.com/sebastienrousseau",
  "numbers": {
   "all_time_downloads": 55873385,
-  "recent_downloads": 2577491,
-  "github_stars": 769,
+  "recent_downloads": 2588892,
+  "github_stars": 770,
   "packages": 217,
   "window_days": 30,
   "as_of": "2026-12-08",
   "display": {
    "all_time_downloads": "55.9M",
    "recent_downloads": "2.6M",
-   "github_stars": "769",
+   "github_stars": "770",
    "packages": "217"
   }
  },
@@ -178,7 +178,7 @@
      "lang": "JavaScript",
      "text": "A fast, open-source password generator built on a zero-dependency hexagonal core.",
      "url": "https://github.com/sebastienrousseau/jspassgen",
-     "stars": 26,
+     "stars": 27,
      "downloads": 1746
     }
    ]
