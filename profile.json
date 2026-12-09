@@ -5,16 +5,16 @@
  "site": "https://sebastienrousseau.com",
  "github": "https://github.com/sebastienrousseau",
  "numbers": {
-  "all_time_downloads": 55946745,
-  "recent_downloads": 2570764,
-  "github_stars": 771,
+  "all_time_downloads": 55962105,
+  "recent_downloads": 2580474,
+  "github_stars": 772,
   "packages": 217,
   "window_days": 30,
   "as_of": "2026-12-09",
   "display": {
-   "all_time_downloads": "55.9M",
+   "all_time_downloads": "56M",
    "recent_downloads": "2.6M",
-   "github_stars": "771",
+   "github_stars": "772",
    "packages": "217"
   }
  },
@@ -73,7 +73,7 @@
      "text": "FIPS 203 ML-KEM for Rust. Pure Rust, no_std, ACVP 180/180 and KyberSlash-clean.",
      "url": "https://github.com/sebastienrousseau/kyberlib",
      "stars": 49,
-     "downloads": 10610
+     "downloads": 10625
     },
     {
      "name": "crypto-service",
@@ -89,7 +89,7 @@
      "text": "Multi-algorithm password hashing with a typed policy, PHC storage and auto-rehash on drift.",
      "url": "https://github.com/sebastienrousseau/hsh",
      "stars": 22,
-     "downloads": 14878
+     "downloads": 14881
     },
     {
      "name": "passmcp",
@@ -114,15 +114,15 @@
      "text": "Secure-by-default static sites with WCAG 2.2 AA validation and CSP and SRI hardening.",
      "url": "https://github.com/sebastienrousseau/static-site-generator",
      "stars": 61,
-     "downloads": 63322
+     "downloads": 63331
     },
     {
      "name": "noyalib",
      "lang": "Rust",
      "text": "YAML 1.2 for Rust: zero unsafe, full serde, lossless CST editing and JSON Schema.",
      "url": "https://github.com/sebastienrousseau/noyalib",
-     "stars": 14,
-     "downloads": 1808539
+     "stars": 15,
+     "downloads": 1813208
     },
     {
      "name": "rlg",
@@ -130,7 +130,7 @@
      "text": "Near-lock-free structured logging with OTLP export and a built-in MCP server.",
      "url": "https://github.com/sebastienrousseau/rlg",
      "stars": 6,
-     "downloads": 144018
+     "downloads": 144105
     },
     {
      "name": "libmake",
