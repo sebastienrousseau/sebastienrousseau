@@ -5,8 +5,8 @@
  "site": "https://sebastienrousseau.com",
  "github": "https://github.com/sebastienrousseau",
  "numbers": {
-  "all_time_downloads": 56034024,
-  "recent_downloads": 2559353,
+  "all_time_downloads": 56049901,
+  "recent_downloads": 2567774,
   "github_stars": 772,
   "packages": 217,
   "window_days": 30,
@@ -73,7 +73,7 @@
      "text": "FIPS 203 ML-KEM for Rust. Pure Rust, no_std, ACVP 180/180 and KyberSlash-clean.",
      "url": "https://github.com/sebastienrousseau/kyberlib",
      "stars": 49,
-     "downloads": 10663
+     "downloads": 10693
     },
     {
      "name": "crypto-service",
@@ -81,7 +81,7 @@
      "text": "50+ classical and post-quantum algorithms, including ML-KEM, ML-DSA and SLH-DSA.",
      "url": "https://github.com/sebastienrousseau/crypto-service",
      "stars": 9,
-     "downloads": 88992
+     "downloads": 88994
     },
     {
      "name": "hsh",
@@ -114,7 +114,7 @@
      "text": "Secure-by-default static sites with WCAG 2.2 AA validation and CSP and SRI hardening.",
      "url": "https://github.com/sebastienrousseau/static-site-generator",
      "stars": 61,
-     "downloads": 63415
+     "downloads": 63450
     },
     {
      "name": "noyalib",
@@ -122,7 +122,7 @@
      "text": "YAML 1.2 for Rust: zero unsafe, full serde, lossless CST editing and JSON Schema.",
      "url": "https://github.com/sebastienrousseau/noyalib",
      "stars": 15,
-     "downloads": 1830697
+     "downloads": 1835146
     },
     {
      "name": "rlg",
@@ -130,7 +130,7 @@
      "text": "Near-lock-free structured logging with OTLP export and a built-in MCP server.",
      "url": "https://github.com/sebastienrousseau/rlg",
      "stars": 6,
-     "downloads": 144420
+     "downloads": 144506
     },
     {
      "name": "libmake",
@@ -186,6 +186,13 @@
  ],
  "articles": [
   {
+   "title": "Agentic Payments in Wholesale Finance: Delegated Decisions, Not Automated Execution",
+   "topic": "APPLIED AI",
+   "date": "9 December 2026",
+   "published": "2026-12-09",
+   "url": "https://sebastienrousseau.com/2026-12-09-agentic-payments-in-wholesale-finance-delegated-decisions-not-automated-execution/"
+  },
+  {
    "title": "Nobody Owns Agent Security: Inside a 9,720-Cell MCP Tool-Poisoning Measurement",
    "topic": "APPLIED AI",
    "date": "3 December 2026",
@@ -198,13 +205,6 @@
    "date": "2 December 2026",
    "published": "2026-12-02",
    "url": "https://sebastienrousseau.com/2026-12-02-spot-checking-cloud-ai-inference/"
-  },
-  {
-   "title": "948 Linux Privilege Escalations for $1.2M: What the AI Pipeline Cost",
-   "topic": "INFRA & CRYPTOGRAPHY",
-   "date": "1 December 2026",
-   "published": "2026-12-01",
-   "url": "https://sebastienrousseau.com/2026-12-01-ai-linux-privilege-escalation-pipeline-cost/"
   }
  ],
  "links": [
