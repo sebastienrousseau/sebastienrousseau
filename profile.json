@@ -5,14 +5,14 @@
  "site": "https://sebastienrousseau.com",
  "github": "https://github.com/sebastienrousseau",
  "numbers": {
-  "all_time_downloads": 56049908,
-  "recent_downloads": 2579352,
+  "all_time_downloads": 56069904,
+  "recent_downloads": 2590828,
   "github_stars": 772,
   "packages": 217,
   "window_days": 30,
   "as_of": "2026-12-10",
   "display": {
-   "all_time_downloads": "56M",
+   "all_time_downloads": "56.1M",
    "recent_downloads": "2.6M",
    "github_stars": "772",
    "packages": "217"
@@ -73,7 +73,7 @@
      "text": "FIPS 203 ML-KEM for Rust. Pure Rust, no_std, ACVP 180/180 and KyberSlash-clean.",
      "url": "https://github.com/sebastienrousseau/kyberlib",
      "stars": 49,
-     "downloads": 10693
+     "downloads": 10701
     },
     {
      "name": "crypto-service",
@@ -89,7 +89,7 @@
      "text": "Multi-algorithm password hashing with a typed policy, PHC storage and auto-rehash on drift.",
      "url": "https://github.com/sebastienrousseau/hsh",
      "stars": 22,
-     "downloads": 14883
+     "downloads": 14884
     },
     {
      "name": "passmcp",
@@ -122,7 +122,7 @@
      "text": "YAML 1.2 for Rust: zero unsafe, full serde, lossless CST editing and JSON Schema.",
      "url": "https://github.com/sebastienrousseau/noyalib",
      "stars": 15,
-     "downloads": 1835146
+     "downloads": 1841311
     },
     {
      "name": "rlg",
@@ -130,7 +130,7 @@
      "text": "Near-lock-free structured logging with OTLP export and a built-in MCP server.",
      "url": "https://github.com/sebastienrousseau/rlg",
      "stars": 6,
-     "downloads": 144506
+     "downloads": 144581
     },
     {
      "name": "libmake",
