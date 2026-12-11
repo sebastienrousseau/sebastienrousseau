@@ -625,7 +625,7 @@
   "crates": {
    "as_of": "2026-12-11",
    "value": {
-    "all_time": 55280654,
+    "all_time": 55295981,
     "by": {
      "agtmls-cli": {
       "all_time": 40,
@@ -644,15 +644,15 @@
       "repo": "agtmls-mcp"
      },
      "cclm": {
-      "all_time": 4155,
+      "all_time": 4156,
       "repo": "mini-functions"
      },
      "cjwt": {
-      "all_time": 3483,
+      "all_time": 3484,
       "repo": "mini-functions"
      },
      "cmn": {
-      "all_time": 9602,
+      "all_time": 9603,
       "repo": "cmn"
      },
      "crypto-service-sdk": {
@@ -660,19 +660,19 @@
       "repo": "crypto-service-sdk-rust"
      },
      "dtt": {
-      "all_time": 157476,
+      "all_time": 157522,
       "repo": "dtt"
      },
      "euxis-commons": {
-      "all_time": 36102,
+      "all_time": 36128,
       "repo": "commons"
      },
      "frontmatter-gen": {
-      "all_time": 35091,
+      "all_time": 35149,
       "repo": "frontmatter-gen"
      },
      "hsh": {
-      "all_time": 14355,
+      "all_time": 14356,
       "repo": "hsh"
      },
      "hsh-backend-awslc": {
@@ -696,11 +696,11 @@
       "repo": "html-generator"
      },
      "http-handle": {
-      "all_time": 26347,
+      "all_time": 26348,
       "repo": "http-handle"
      },
      "idk": {
-      "all_time": 4224,
+      "all_time": 4225,
       "repo": "mini-functions"
      },
      "jspassgen": {
@@ -724,7 +724,7 @@
       "repo": "libmake"
      },
      "libyml": {
-      "all_time": 25668866,
+      "all_time": 25673604,
       "repo": "libyml"
      },
      "mcp-serve": {
@@ -732,7 +732,7 @@
       "repo": "mcp-serve"
      },
      "mdg": {
-      "all_time": 2972,
+      "all_time": 2973,
       "repo": "mini-functions"
      },
      "mdx-gen": {
@@ -740,7 +740,7 @@
       "repo": "mdx-gen"
      },
      "metadata-gen": {
-      "all_time": 22682,
+      "all_time": 22683,
       "repo": "metadata-gen"
      },
      "mini-functions": {
@@ -756,7 +756,7 @@
       "repo": "noya-cli"
      },
      "noyalib": {
-      "all_time": 1855864,
+      "all_time": 1859881,
       "repo": "noyalib"
      },
      "noyalib-lsp": {
@@ -768,7 +768,7 @@
       "repo": "noyalib-mcp"
      },
      "noyalib-serde-yaml": {
-      "all_time": 71195,
+      "all_time": 71346,
       "repo": "noyalib-serde-yaml"
      },
      "noyalib-wasm": {
@@ -780,7 +780,7 @@
       "repo": "nucleusflow"
      },
      "oxml": {
-      "all_time": 15977,
+      "all_time": 16000,
       "repo": "oxml"
      },
      "oxml-cli": {
@@ -808,7 +808,7 @@
       "repo": "pain"
      },
      "pain001-sdk": {
-      "all_time": 93,
+      "all_time": 97,
       "repo": "pain001-sdk-rust"
      },
      "passmcp-sdk": {
@@ -824,11 +824,11 @@
       "repo": "mini-functions"
      },
      "qrc": {
-      "all_time": 13167,
+      "all_time": 13168,
       "repo": "qrc"
      },
      "rlg": {
-      "all_time": 137709,
+      "all_time": 137777,
       "repo": "rlg"
      },
      "rlg-cli": {
@@ -872,11 +872,11 @@
       "repo": "rlg"
      },
      "rss-gen": {
-      "all_time": 28846,
+      "all_time": 28852,
       "repo": "rssgen"
      },
      "serde_yml": {
-      "all_time": 26682970,
+      "all_time": 26689031,
       "repo": "serde_yml"
      },
      "sitemap-gen": {
@@ -920,7 +920,7 @@
       "repo": "staticdatagen"
      },
      "staticweaver": {
-      "all_time": 21340,
+      "all_time": 21342,
       "repo": "staticweaver"
      },
      "staticweaver-async": {
@@ -984,7 +984,7 @@
       "repo": "tunnelward"
      },
      "vrd": {
-      "all_time": 154365,
+      "all_time": 154437,
       "repo": "vrd"
      },
      "wiserone": {
@@ -992,16 +992,16 @@
       "repo": "wiserone"
      },
      "xmlschema": {
-      "all_time": 6963,
+      "all_time": 6981,
       "repo": "xmlschema"
      },
      "xtasks": {
-      "all_time": 32516,
+      "all_time": 32544,
       "repo": "xtasks"
      }
     },
     "packages": 93,
-    "recent": 2342044
+    "recent": 2354532
    }
   },
   "github": {
@@ -1151,7 +1151,7 @@
      "markdownlint-config": 0,
      "mcp-serve": 0,
      "mdx-gen": 10,
-     "metadata-gen": 2,
+     "metadata-gen": 3,
      "mini-functions": 14,
      "minifunctions.github.io": 2,
      "mocha-config": 0,
@@ -1280,7 +1280,7 @@
      "zig-config": 0,
      "zwift": 0
     },
-    "stars": 773
+    "stars": 774
    }
   },
   "npm": {
