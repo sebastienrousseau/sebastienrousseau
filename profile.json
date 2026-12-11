@@ -5,15 +5,15 @@
  "site": "https://sebastienrousseau.com",
  "github": "https://github.com/sebastienrousseau",
  "numbers": {
-  "all_time_downloads": 56069904,
-  "recent_downloads": 2590828,
+  "all_time_downloads": 56097937,
+  "recent_downloads": 2514659,
   "github_stars": 772,
   "packages": 217,
   "window_days": 30,
   "as_of": "2026-12-10",
   "display": {
    "all_time_downloads": "56.1M",
-   "recent_downloads": "2.6M",
+   "recent_downloads": "2.5M",
    "github_stars": "772",
    "packages": "217"
   }
@@ -32,7 +32,7 @@
      "text": "Generate and validate ISO 20022 pain.001 payment files from CSV, SQLite, JSON or Parquet.",
      "url": "https://github.com/sebastienrousseau/pain001",
      "stars": 49,
-     "downloads": 108904
+     "downloads": 109120
     },
     {
      "name": "pacs008",
@@ -40,7 +40,7 @@
      "text": "Generate, validate, parse and audit pacs.008 FI-to-FI credit transfers with scheme-aware rules.",
      "url": "https://github.com/sebastienrousseau/pacs008",
      "stars": 4,
-     "downloads": 12406
+     "downloads": 12456
     },
     {
      "name": "bankstatementparser",
@@ -48,7 +48,7 @@
      "text": "Parse CAMT, MT940, OFX, CSV and PDF bank statements into one unified transaction model.",
      "url": "https://github.com/sebastienrousseau/bankstatementparser",
      "stars": 67,
-     "downloads": 45257
+     "downloads": 45338
     },
     {
      "name": "iso20022-mcp",
@@ -56,7 +56,7 @@
      "text": "One MCP gateway to search, validate, generate and parse ISO 20022 across pain, pacs, camt and acmt.",
      "url": "https://github.com/sebastienrousseau/iso20022-mcp",
      "stars": 1,
-     "downloads": 12316
+     "downloads": 12327
     }
    ]
   },
@@ -73,7 +73,7 @@
      "text": "FIPS 203 ML-KEM for Rust. Pure Rust, no_std, ACVP 180/180 and KyberSlash-clean.",
      "url": "https://github.com/sebastienrousseau/kyberlib",
      "stars": 49,
-     "downloads": 10701
+     "downloads": 10728
     },
     {
      "name": "crypto-service",
@@ -114,7 +114,7 @@
      "text": "Secure-by-default static sites with WCAG 2.2 AA validation and CSP and SRI hardening.",
      "url": "https://github.com/sebastienrousseau/static-site-generator",
      "stars": 61,
-     "downloads": 63450
+     "downloads": 63454
     },
     {
      "name": "noyalib",
@@ -122,7 +122,7 @@
      "text": "YAML 1.2 for Rust: zero unsafe, full serde, lossless CST editing and JSON Schema.",
      "url": "https://github.com/sebastienrousseau/noyalib",
      "stars": 15,
-     "downloads": 1841311
+     "downloads": 1847760
     },
     {
      "name": "rlg",
@@ -130,7 +130,7 @@
      "text": "Near-lock-free structured logging with OTLP export and a built-in MCP server.",
      "url": "https://github.com/sebastienrousseau/rlg",
      "stars": 6,
-     "downloads": 144581
+     "downloads": 144630
     },
     {
      "name": "libmake",
@@ -138,7 +138,7 @@
      "text": "A code generator that removes the repetitive work of building high-quality Rust libraries.",
      "url": "https://github.com/sebastienrousseau/libmake",
      "stars": 30,
-     "downloads": 31005
+     "downloads": 31006
     }
    ]
   },
