@@ -5,8 +5,8 @@
  "site": "https://sebastienrousseau.com",
  "github": "https://github.com/sebastienrousseau",
  "numbers": {
-  "all_time_downloads": 56100654,
-  "recent_downloads": 2529920,
+  "all_time_downloads": 56111531,
+  "recent_downloads": 2537763,
   "github_stars": 772,
   "packages": 217,
   "window_days": 30,
@@ -122,7 +122,7 @@
      "text": "YAML 1.2 for Rust: zero unsafe, full serde, lossless CST editing and JSON Schema.",
      "url": "https://github.com/sebastienrousseau/noyalib",
      "stars": 15,
-     "downloads": 1847760
+     "downloads": 1850228
     },
     {
      "name": "rlg",
@@ -130,7 +130,7 @@
      "text": "Near-lock-free structured logging with OTLP export and a built-in MCP server.",
      "url": "https://github.com/sebastienrousseau/rlg",
      "stars": 6,
-     "downloads": 144630
+     "downloads": 144737
     },
     {
      "name": "libmake",
