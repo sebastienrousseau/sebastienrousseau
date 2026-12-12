@@ -5,8 +5,8 @@
  "site": "https://sebastienrousseau.com",
  "github": "https://github.com/sebastienrousseau",
  "numbers": {
-  "all_time_downloads": 56186773,
-  "recent_downloads": 2522446,
+  "all_time_downloads": 56187652,
+  "recent_downloads": 2530071,
   "github_stars": 774,
   "packages": 217,
   "window_days": 30,
@@ -122,7 +122,7 @@
      "text": "YAML 1.2 for Rust: zero unsafe, full serde, lossless CST editing and JSON Schema.",
      "url": "https://github.com/sebastienrousseau/noyalib",
      "stars": 15,
-     "downloads": 1867425
+     "downloads": 1867689
     },
     {
      "name": "rlg",
