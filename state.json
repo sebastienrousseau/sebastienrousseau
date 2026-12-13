@@ -1001,7 +1001,7 @@
      }
     },
     "packages": 93,
-    "recent": 2287041
+    "recent": 2294075
    }
   },
   "github": {
@@ -1259,6 +1259,7 @@
      "structured-address-fix-mcp": 1,
      "stylelint-config": 0,
      "swift-config": 0,
+     "swiftcore": 0,
      "swiftdev": 0,
      "tailwindcss-config": 0,
      "talkwave": 3,
