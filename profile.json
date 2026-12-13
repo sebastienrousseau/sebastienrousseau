@@ -5,12 +5,12 @@
  "site": "https://sebastienrousseau.com",
  "github": "https://github.com/sebastienrousseau",
  "numbers": {
-  "all_time_downloads": 56263882,
-  "recent_downloads": 2511279,
+  "all_time_downloads": 56278920,
+  "recent_downloads": 2520022,
   "github_stars": 775,
   "packages": 217,
   "window_days": 30,
-  "as_of": "2026-12-12",
+  "as_of": "2026-12-13",
   "display": {
    "all_time_downloads": "56.3M",
    "recent_downloads": "2.5M",
@@ -73,7 +73,7 @@
      "text": "FIPS 203 ML-KEM for Rust. Pure Rust, no_std, ACVP 180/180 and KyberSlash-clean.",
      "url": "https://github.com/sebastienrousseau/kyberlib",
      "stars": 49,
-     "downloads": 10820
+     "downloads": 10821
     },
     {
      "name": "crypto-service",
@@ -122,7 +122,7 @@
      "text": "YAML 1.2 for Rust: zero unsafe, full serde, lossless CST editing and JSON Schema.",
      "url": "https://github.com/sebastienrousseau/noyalib",
      "stars": 15,
-     "downloads": 1883728
+     "downloads": 1886403
     },
     {
      "name": "rlg",
@@ -130,7 +130,7 @@
      "text": "Near-lock-free structured logging with OTLP export and a built-in MCP server.",
      "url": "https://github.com/sebastienrousseau/rlg",
      "stars": 6,
-     "downloads": 145560
+     "downloads": 145609
     },
     {
      "name": "libmake",
@@ -163,7 +163,7 @@
      "text": "A multi-tenant, AI-native CDN you can read end to end and deploy yourself.",
      "url": "https://github.com/sebastienrousseau/cloudcdn.pro",
      "stars": 6,
-     "downloads": 908
+     "downloads": 919
     },
     {
      "name": "dotfiles",
