@@ -5,12 +5,12 @@
  "site": "https://sebastienrousseau.com",
  "github": "https://github.com/sebastienrousseau",
  "numbers": {
-  "all_time_downloads": 56348008,
-  "recent_downloads": 2531677,
+  "all_time_downloads": 56349737,
+  "recent_downloads": 2538956,
   "github_stars": 775,
   "packages": 217,
   "window_days": 30,
-  "as_of": "2026-12-13",
+  "as_of": "2026-12-14",
   "display": {
    "all_time_downloads": "56.3M",
    "recent_downloads": "2.5M",
@@ -163,7 +163,7 @@
      "text": "A multi-tenant, AI-native CDN you can read end to end and deploy yourself.",
      "url": "https://github.com/sebastienrousseau/cloudcdn.pro",
      "stars": 6,
-     "downloads": 919
+     "downloads": 923
     },
     {
      "name": "dotfiles",
