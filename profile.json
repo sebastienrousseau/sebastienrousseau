@@ -5,14 +5,14 @@
  "site": "https://sebastienrousseau.com",
  "github": "https://github.com/sebastienrousseau",
  "numbers": {
-  "all_time_downloads": 56349737,
-  "recent_downloads": 2538956,
+  "all_time_downloads": 56353204,
+  "recent_downloads": 2549504,
   "github_stars": 775,
   "packages": 217,
   "window_days": 30,
   "as_of": "2026-12-14",
   "display": {
-   "all_time_downloads": "56.3M",
+   "all_time_downloads": "56.4M",
    "recent_downloads": "2.5M",
    "github_stars": "775",
    "packages": "217"
@@ -81,7 +81,7 @@
      "text": "50+ classical and post-quantum algorithms, including ML-KEM, ML-DSA and SLH-DSA.",
      "url": "https://github.com/sebastienrousseau/crypto-service",
      "stars": 9,
-     "downloads": 91082
+     "downloads": 91161
     },
     {
      "name": "hsh",
@@ -114,7 +114,7 @@
      "text": "Secure-by-default static sites with WCAG 2.2 AA validation and CSP and SRI hardening.",
      "url": "https://github.com/sebastienrousseau/static-site-generator",
      "stars": 61,
-     "downloads": 64160
+     "downloads": 64167
     },
     {
      "name": "noyalib",
@@ -122,7 +122,7 @@
      "text": "YAML 1.2 for Rust: zero unsafe, full serde, lossless CST editing and JSON Schema.",
      "url": "https://github.com/sebastienrousseau/noyalib",
      "stars": 15,
-     "downloads": 1899488
+     "downloads": 1900618
     },
     {
      "name": "rlg",
@@ -130,7 +130,7 @@
      "text": "Near-lock-free structured logging with OTLP export and a built-in MCP server.",
      "url": "https://github.com/sebastienrousseau/rlg",
      "stars": 6,
-     "downloads": 146250
+     "downloads": 146414
     },
     {
      "name": "libmake",
