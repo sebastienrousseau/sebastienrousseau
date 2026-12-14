@@ -625,14 +625,14 @@
   "crates": {
    "as_of": "2026-12-14",
    "value": {
-    "all_time": 55458001,
+    "all_time": 55472261,
     "by": {
      "agtmls-cli": {
       "all_time": 40,
       "repo": "agtmls-core"
      },
      "agtmls-core": {
-      "all_time": 219,
+      "all_time": 229,
       "repo": "agtmls-core"
      },
      "agtmls-lsp": {
@@ -652,7 +652,7 @@
       "repo": "mini-functions"
      },
      "cmn": {
-      "all_time": 9606,
+      "all_time": 9608,
       "repo": "cmn"
      },
      "crypto-service-sdk": {
@@ -660,19 +660,19 @@
       "repo": "crypto-service-sdk-rust"
      },
      "dtt": {
-      "all_time": 158879,
+      "all_time": 158973,
       "repo": "dtt"
      },
      "euxis-commons": {
-      "all_time": 38259,
+      "all_time": 38506,
       "repo": "commons"
      },
      "frontmatter-gen": {
-      "all_time": 36053,
+      "all_time": 36064,
       "repo": "frontmatter-gen"
      },
      "hsh": {
-      "all_time": 14361,
+      "all_time": 14362,
       "repo": "hsh"
      },
      "hsh-backend-awslc": {
@@ -708,7 +708,7 @@
       "repo": "jspassgen-sdk-rust"
      },
      "kyberlib": {
-      "all_time": 10744,
+      "all_time": 10768,
       "repo": "kyberlib"
      },
      "kyberlib-wasm": {
@@ -724,7 +724,7 @@
       "repo": "libmake"
      },
      "libyml": {
-      "all_time": 25717670,
+      "all_time": 25721997,
       "repo": "libyml"
      },
      "mcp-serve": {
@@ -740,7 +740,7 @@
       "repo": "mdx-gen"
      },
      "metadata-gen": {
-      "all_time": 23612,
+      "all_time": 23653,
       "repo": "metadata-gen"
      },
      "mini-functions": {
@@ -748,7 +748,7 @@
       "repo": "mini-functions"
      },
      "nalufx-engine": {
-      "all_time": 50,
+      "all_time": 54,
       "repo": "nalufx"
      },
      "noya-cli": {
@@ -756,7 +756,7 @@
       "repo": "noya-cli"
      },
      "noyalib": {
-      "all_time": 1900618,
+      "all_time": 1903233,
       "repo": "noyalib"
      },
      "noyalib-lsp": {
@@ -768,7 +768,7 @@
       "repo": "noyalib-mcp"
      },
      "noyalib-serde-yaml": {
-      "all_time": 73374,
+      "all_time": 73530,
       "repo": "noyalib-serde-yaml"
      },
      "noyalib-wasm": {
@@ -780,7 +780,7 @@
       "repo": "nucleusflow"
      },
      "oxml": {
-      "all_time": 18173,
+      "all_time": 18327,
       "repo": "oxml"
      },
      "oxml-cli": {
@@ -788,7 +788,7 @@
       "repo": "oxml-cli"
      },
      "oxml-json": {
-      "all_time": 1263,
+      "all_time": 1267,
       "repo": "oxml-json"
      },
      "oxml-lsp": {
@@ -816,11 +816,11 @@
       "repo": "passmcp-sdk-rust"
      },
      "petitcarnets": {
-      "all_time": 1730,
+      "all_time": 1810,
       "repo": "petitcarnets"
      },
      "psph": {
-      "all_time": 2142,
+      "all_time": 2143,
       "repo": "mini-functions"
      },
      "qrc": {
@@ -828,59 +828,59 @@
       "repo": "qrc"
      },
      "rlg": {
-      "all_time": 138504,
+      "all_time": 138623,
       "repo": "rlg"
      },
      "rlg-cli": {
-      "all_time": 622,
+      "all_time": 624,
       "repo": "rlg"
      },
      "rlg-core": {
-      "all_time": 1590,
+      "all_time": 1596,
       "repo": "rlg"
      },
      "rlg-ebpf": {
-      "all_time": 127,
+      "all_time": 129,
       "repo": "rlg"
      },
      "rlg-mcp": {
-      "all_time": 351,
+      "all_time": 353,
       "repo": "rlg"
      },
      "rlg-otlp": {
-      "all_time": 1972,
+      "all_time": 2057,
       "repo": "rlg"
      },
      "rlg-redact": {
-      "all_time": 1965,
+      "all_time": 2049,
       "repo": "rlg"
      },
      "rlg-report": {
-      "all_time": 317,
+      "all_time": 319,
       "repo": "rlg"
      },
      "rlg-test": {
-      "all_time": 323,
+      "all_time": 325,
       "repo": "rlg"
      },
      "rlg-tower": {
-      "all_time": 326,
+      "all_time": 328,
       "repo": "rlg"
      },
      "rlg-wasm": {
-      "all_time": 317,
+      "all_time": 319,
       "repo": "rlg"
      },
      "rss-gen": {
-      "all_time": 29755,
+      "all_time": 29798,
       "repo": "rssgen"
      },
      "serde_yml": {
-      "all_time": 26745454,
+      "all_time": 26751410,
       "repo": "serde_yml"
      },
      "sitemap-gen": {
-      "all_time": 22393,
+      "all_time": 22432,
       "repo": "sitemap-gen"
      },
      "ssg": {
@@ -932,7 +932,7 @@
       "repo": "staticweaver"
      },
      "staticweaver-core": {
-      "all_time": 442,
+      "all_time": 465,
       "repo": "staticweaver"
      },
      "tunnelward": {
@@ -940,51 +940,51 @@
       "repo": "tunnelward"
      },
      "tunnelward-attest": {
-      "all_time": 397,
+      "all_time": 398,
       "repo": "tunnelward"
      },
      "tunnelward-audit": {
-      "all_time": 596,
+      "all_time": 597,
       "repo": "tunnelward"
      },
      "tunnelward-conformance": {
-      "all_time": 290,
+      "all_time": 291,
       "repo": "tunnelward"
      },
      "tunnelward-connector": {
-      "all_time": 478,
+      "all_time": 479,
       "repo": "tunnelward"
      },
      "tunnelward-crypto": {
-      "all_time": 1008,
+      "all_time": 1009,
       "repo": "tunnelward"
      },
      "tunnelward-gateway": {
-      "all_time": 435,
+      "all_time": 436,
       "repo": "tunnelward"
      },
      "tunnelward-identity": {
-      "all_time": 524,
+      "all_time": 525,
       "repo": "tunnelward"
      },
      "tunnelward-mcp": {
-      "all_time": 610,
+      "all_time": 611,
       "repo": "tunnelward"
      },
      "tunnelward-policy": {
-      "all_time": 468,
+      "all_time": 469,
       "repo": "tunnelward"
      },
      "tunnelward-proto": {
-      "all_time": 901,
+      "all_time": 902,
       "repo": "tunnelward"
      },
      "tunnelward-risk": {
-      "all_time": 374,
+      "all_time": 375,
       "repo": "tunnelward"
      },
      "vrd": {
-      "all_time": 154972,
+      "all_time": 155032,
       "repo": "vrd"
      },
      "wiserone": {
@@ -992,7 +992,7 @@
       "repo": "wiserone"
      },
      "xmlschema": {
-      "all_time": 7137,
+      "all_time": 7186,
       "repo": "xmlschema"
      },
      "xtasks": {
@@ -1001,7 +1001,7 @@
      }
     },
     "packages": 93,
-    "recent": 2296329
+    "recent": 2305650
    }
   },
   "github": {
