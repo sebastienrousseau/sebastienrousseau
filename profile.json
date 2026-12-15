@@ -5,8 +5,8 @@
  "site": "https://sebastienrousseau.com",
  "github": "https://github.com/sebastienrousseau",
  "numbers": {
-  "all_time_downloads": 56446110,
-  "recent_downloads": 2569367,
+  "all_time_downloads": 56447547,
+  "recent_downloads": 2579849,
   "github_stars": 777,
   "packages": 217,
   "window_days": 30,
@@ -81,7 +81,7 @@
      "text": "50+ classical and post-quantum algorithms, including ML-KEM, ML-DSA and SLH-DSA.",
      "url": "https://github.com/sebastienrousseau/crypto-service",
      "stars": 9,
-     "downloads": 91247
+     "downloads": 92161
     },
     {
      "name": "hsh",
@@ -114,7 +114,7 @@
      "text": "Secure-by-default static sites with WCAG 2.2 AA validation and CSP and SRI hardening.",
      "url": "https://github.com/sebastienrousseau/static-site-generator",
      "stars": 61,
-     "downloads": 64251
+     "downloads": 64257
     },
     {
      "name": "noyalib",
@@ -122,7 +122,7 @@
      "text": "YAML 1.2 for Rust: zero unsafe, full serde, lossless CST editing and JSON Schema.",
      "url": "https://github.com/sebastienrousseau/noyalib",
      "stars": 15,
-     "downloads": 1920380
+     "downloads": 1920433
     },
     {
      "name": "rlg",
@@ -163,7 +163,7 @@
      "text": "A multi-tenant, AI-native CDN you can read end to end and deploy yourself.",
      "url": "https://github.com/sebastienrousseau/cloudcdn.pro",
      "stars": 6,
-     "downloads": 923
+     "downloads": 947
     },
     {
      "name": "dotfiles",
