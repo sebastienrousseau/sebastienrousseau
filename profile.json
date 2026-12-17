@@ -5,15 +5,15 @@
  "site": "https://sebastienrousseau.com",
  "github": "https://github.com/sebastienrousseau",
  "numbers": {
-  "all_time_downloads": 56600067,
-  "recent_downloads": 2597604,
+  "all_time_downloads": 56618194,
+  "recent_downloads": 2518244,
   "github_stars": 777,
   "packages": 217,
   "window_days": 30,
   "as_of": "2026-12-16",
   "display": {
    "all_time_downloads": "56.6M",
-   "recent_downloads": "2.6M",
+   "recent_downloads": "2.5M",
    "github_stars": "777",
    "packages": "217"
   }
@@ -48,7 +48,7 @@
      "text": "Parse CAMT, MT940, OFX, CSV and PDF bank statements into one unified transaction model.",
      "url": "https://github.com/sebastienrousseau/bankstatementparser",
      "stars": 67,
-     "downloads": 47957
+     "downloads": 47958
     },
     {
      "name": "iso20022-mcp",
@@ -73,7 +73,7 @@
      "text": "FIPS 203 ML-KEM for Rust. Pure Rust, no_std, ACVP 180/180 and KyberSlash-clean.",
      "url": "https://github.com/sebastienrousseau/kyberlib",
      "stars": 50,
-     "downloads": 10908
+     "downloads": 10910
     },
     {
      "name": "crypto-service",
@@ -114,7 +114,7 @@
      "text": "Secure-by-default static sites with WCAG 2.2 AA validation and CSP and SRI hardening.",
      "url": "https://github.com/sebastienrousseau/static-site-generator",
      "stars": 61,
-     "downloads": 64309
+     "downloads": 64323
     },
     {
      "name": "noyalib",
@@ -122,7 +122,7 @@
      "text": "YAML 1.2 for Rust: zero unsafe, full serde, lossless CST editing and JSON Schema.",
      "url": "https://github.com/sebastienrousseau/noyalib",
      "stars": 15,
-     "downloads": 1953724
+     "downloads": 1957047
     },
     {
      "name": "rlg",
@@ -130,7 +130,7 @@
      "text": "Near-lock-free structured logging with OTLP export and a built-in MCP server.",
      "url": "https://github.com/sebastienrousseau/rlg",
      "stars": 6,
-     "downloads": 147995
+     "downloads": 148036
     },
     {
      "name": "libmake",
