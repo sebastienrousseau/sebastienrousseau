@@ -164,9 +164,9 @@
    "as_of": "2026-12-17",
    "closed": 3512,
    "closed_through": "2026-11-14",
-   "recent": 820,
+   "recent": 835,
    "repo": "crypto-service",
-   "total": 4514
+   "total": 4529
   },
   "@sebastienrousseau/crypto-prisma": {
    "as_of": "2026-12-17",
@@ -1005,7 +1005,7 @@
      }
     },
     "packages": 94,
-    "recent": 2333767
+    "recent": 2345440
    }
   },
   "github": {
@@ -1292,7 +1292,7 @@
   "npm": {
    "as_of": "2026-12-17",
    "value": {
-    "all_time": 295807,
+    "all_time": 295822,
     "by": {
      "@passmcp/sdk": {
       "all_time": 261,
@@ -1375,7 +1375,7 @@
       "repo": "crypto-service"
      },
      "@sebastienrousseau/crypto-middleware": {
-      "all_time": 4514,
+      "all_time": 4529,
       "repo": "crypto-service"
      },
      "@sebastienrousseau/crypto-prisma": {
@@ -1592,7 +1592,7 @@
      }
     },
     "packages": 74,
-    "recent": 90542
+    "recent": 90557
    }
   },
   "pypi": {
