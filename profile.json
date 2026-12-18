@@ -5,15 +5,15 @@
  "site": "https://sebastienrousseau.com",
  "github": "https://github.com/sebastienrousseau",
  "numbers": {
-  "all_time_downloads": 56699553,
-  "recent_downloads": 2595869,
+  "all_time_downloads": 56724460,
+  "recent_downloads": 2505893,
   "github_stars": 777,
   "packages": 218,
   "window_days": 30,
   "as_of": "2026-12-17",
   "display": {
    "all_time_downloads": "56.7M",
-   "recent_downloads": "2.6M",
+   "recent_downloads": "2.5M",
    "github_stars": "777",
    "packages": "218"
   }
@@ -32,7 +32,7 @@
      "text": "Generate and validate ISO 20022 pain.001 payment files from CSV, SQLite, JSON or Parquet.",
      "url": "https://github.com/sebastienrousseau/pain001",
      "stars": 49,
-     "downloads": 114658
+     "downloads": 114659
     },
     {
      "name": "pacs008",
@@ -48,7 +48,7 @@
      "text": "Parse CAMT, MT940, OFX, CSV and PDF bank statements into one unified transaction model.",
      "url": "https://github.com/sebastienrousseau/bankstatementparser",
      "stars": 67,
-     "downloads": 48118
+     "downloads": 48119
     },
     {
      "name": "iso20022-mcp",
@@ -73,7 +73,7 @@
      "text": "FIPS 203 ML-KEM for Rust. Pure Rust, no_std, ACVP 180/180 and KyberSlash-clean.",
      "url": "https://github.com/sebastienrousseau/kyberlib",
      "stars": 50,
-     "downloads": 11140
+     "downloads": 11146
     },
     {
      "name": "crypto-service",
@@ -122,7 +122,7 @@
      "text": "YAML 1.2 for Rust: zero unsafe, full serde, lossless CST editing and JSON Schema.",
      "url": "https://github.com/sebastienrousseau/noyalib",
      "stars": 15,
-     "downloads": 1973752
+     "downloads": 1978045
     },
     {
      "name": "rlg",
@@ -130,7 +130,7 @@
      "text": "Near-lock-free structured logging with OTLP export and a built-in MCP server.",
      "url": "https://github.com/sebastienrousseau/rlg",
      "stars": 6,
-     "downloads": 148194
+     "downloads": 148209
     },
     {
      "name": "libmake",
