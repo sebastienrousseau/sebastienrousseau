@@ -1005,7 +1005,7 @@
      }
     },
     "packages": 94,
-    "recent": 2338998
+    "recent": 2352122
    }
   },
   "github": {
@@ -1033,7 +1033,6 @@
      "askiso.github.io": 0,
      "audioanalyser.github.io": 6,
      "audiotext": 0,
-     "audiowavelib": 6,
      "bankingonai.github.io": 0,
      "bankingonquantum.github.io": 2,
      "bankstatementparser": 67,
@@ -1051,7 +1050,9 @@
      "bankstatementparser-writer-swift": 0,
      "bankstatementparser-writer-xlsx": 1,
      "bankstatementparser.github.io": 4,
+     "beonux": 0,
      "beonux-builder": 0,
+     "beonux-shell": 0,
      "biome-config": 0,
      "browserslist-config": 0,
      "c-config": 0,
@@ -1103,7 +1104,6 @@
      "faster-exchange-core": 1,
      "frontmatter-gen": 3,
      "frontmatter-gen.github.io": 0,
-     "gameenginelib": 1,
      "generator-avionic": 11,
      "generator-melionic": 0,
      "go-config": 0,
@@ -1275,6 +1275,8 @@
      "tsdev": 0,
      "tunnelward": 2,
      "tunnelward.github.io": 0,
+     "twoofyapp": 0,
+     "twoofydesign": 0,
      "uon": 0,
      "uon.github.io": 0,
      "vitest-config": 1,
@@ -1289,7 +1291,7 @@
      "zig-config": 0,
      "zwift": 0
     },
-    "stars": 777
+    "stars": 770
    }
   },
   "npm": {
