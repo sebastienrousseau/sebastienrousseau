@@ -5,15 +5,15 @@
  "site": "https://sebastienrousseau.com",
  "github": "https://github.com/sebastienrousseau",
  "numbers": {
-  "all_time_downloads": 56858775,
-  "recent_downloads": 2547487,
+  "all_time_downloads": 56859291,
+  "recent_downloads": 2556786,
   "github_stars": 770,
   "packages": 218,
   "window_days": 30,
   "as_of": "2026-12-19",
   "display": {
    "all_time_downloads": "56.9M",
-   "recent_downloads": "2.5M",
+   "recent_downloads": "2.6M",
    "github_stars": "770",
    "packages": "218"
   }
@@ -81,7 +81,7 @@
      "text": "50+ classical and post-quantum algorithms, including ML-KEM, ML-DSA and SLH-DSA.",
      "url": "https://github.com/sebastienrousseau/crypto-service",
      "stars": 9,
-     "downloads": 94449
+     "downloads": 94768
     },
     {
      "name": "hsh",
@@ -163,7 +163,7 @@
      "text": "A multi-tenant, AI-native CDN you can read end to end and deploy yourself.",
      "url": "https://github.com/sebastienrousseau/cloudcdn.pro",
      "stars": 6,
-     "downloads": 979
+     "downloads": 986
     },
     {
      "name": "dotfiles",
