@@ -337,164 +337,164 @@
    "total": 2422
   },
   "@sebastienrousseau/kotlin-config": {
-   "as_of": "2026-12-18",
-   "closed": 365,
-   "closed_through": "2026-11-15",
-   "recent": 131,
+   "as_of": "2026-12-19",
+   "closed": 542,
+   "closed_through": "2026-11-16",
+   "recent": 133,
    "repo": "kotlin-config",
-   "total": 699
+   "total": 706
   },
   "@sebastienrousseau/lefthook-config": {
-   "as_of": "2026-12-18",
-   "closed": 806,
-   "closed_through": "2026-11-15",
-   "recent": 1356,
+   "as_of": "2026-12-19",
+   "closed": 1014,
+   "closed_through": "2026-11-16",
+   "recent": 1263,
    "repo": "lefthook-config",
-   "total": 2417
-  },
-  "@sebastienrousseau/lua-config": {
-   "as_of": "2026-12-18",
-   "closed": 356,
-   "closed_through": "2026-11-15",
-   "recent": 115,
-   "repo": "lua-config",
-   "total": 665
-  },
-  "@sebastienrousseau/maccfg": {
-   "as_of": "2026-12-18",
-   "closed": 2690,
-   "closed_through": "2026-11-15",
-   "recent": 83,
-   "repo": "maccfg",
-   "total": 2775
-  },
-  "@sebastienrousseau/markdownlint-config": {
-   "as_of": "2026-12-18",
-   "closed": 5179,
-   "closed_through": "2026-11-15",
-   "recent": 3022,
-   "repo": "markdownlint-config",
-   "total": 8803
-  },
-  "@sebastienrousseau/mocha-config": {
-   "as_of": "2026-12-18",
-   "closed": 4949,
-   "closed_through": "2026-11-15",
-   "recent": 2369,
-   "repo": "mocha-config",
-   "total": 7791
-  },
-  "@sebastienrousseau/noyalib-mcp": {
-   "as_of": "2026-12-18",
-   "closed": 6596,
-   "closed_through": "2026-11-15",
-   "recent": 1362,
-   "repo": "noyalib-mcp",
-   "total": 8134
-  },
-  "@sebastienrousseau/noyalib-wasm": {
-   "as_of": "2026-12-18",
-   "closed": 6256,
-   "closed_through": "2026-11-15",
-   "recent": 2328,
-   "repo": "noyalib-wasm",
-   "total": 8756
-  },
-  "@sebastienrousseau/open-sans": {
-   "as_of": "2026-12-18",
-   "closed": 1576,
-   "closed_through": "2026-11-15",
-   "recent": 89,
-   "repo": "open-sans.github.io",
-   "total": 1667
-  },
-  "@sebastienrousseau/oxlint-config": {
-   "as_of": "2026-12-18",
-   "closed": 805,
-   "closed_through": "2026-11-15",
-   "recent": 1374,
-   "repo": "oxlint-config",
    "total": 2431
   },
+  "@sebastienrousseau/lua-config": {
+   "as_of": "2026-12-19",
+   "closed": 523,
+   "closed_through": "2026-11-16",
+   "recent": 118,
+   "repo": "lua-config",
+   "total": 673
+  },
+  "@sebastienrousseau/maccfg": {
+   "as_of": "2026-12-19",
+   "closed": 2691,
+   "closed_through": "2026-11-16",
+   "recent": 92,
+   "repo": "maccfg",
+   "total": 2785
+  },
+  "@sebastienrousseau/markdownlint-config": {
+   "as_of": "2026-12-19",
+   "closed": 5614,
+   "closed_through": "2026-11-16",
+   "recent": 2919,
+   "repo": "markdownlint-config",
+   "total": 8839
+  },
+  "@sebastienrousseau/mocha-config": {
+   "as_of": "2026-12-19",
+   "closed": 5249,
+   "closed_through": "2026-11-16",
+   "recent": 2288,
+   "repo": "mocha-config",
+   "total": 7818
+  },
+  "@sebastienrousseau/noyalib-mcp": {
+   "as_of": "2026-12-19",
+   "closed": 6598,
+   "closed_through": "2026-11-16",
+   "recent": 1398,
+   "repo": "noyalib-mcp",
+   "total": 8181
+  },
+  "@sebastienrousseau/noyalib-wasm": {
+   "as_of": "2026-12-19",
+   "closed": 6259,
+   "closed_through": "2026-11-16",
+   "recent": 2374,
+   "repo": "noyalib-wasm",
+   "total": 8814
+  },
+  "@sebastienrousseau/open-sans": {
+   "as_of": "2026-12-19",
+   "closed": 1577,
+   "closed_through": "2026-11-16",
+   "recent": 96,
+   "repo": "open-sans.github.io",
+   "total": 1675
+  },
+  "@sebastienrousseau/oxlint-config": {
+   "as_of": "2026-12-19",
+   "closed": 1006,
+   "closed_through": "2026-11-16",
+   "recent": 1281,
+   "repo": "oxlint-config",
+   "total": 2446
+  },
   "@sebastienrousseau/php-config": {
-   "as_of": "2026-12-18",
-   "closed": 381,
-   "closed_through": "2026-11-15",
-   "recent": 120,
+   "as_of": "2026-12-19",
+   "closed": 384,
+   "closed_through": "2026-11-16",
+   "recent": 119,
    "repo": "php-config",
-   "total": 669
+   "total": 677
   },
   "@sebastienrousseau/playwright-config": {
-   "as_of": "2026-12-18",
-   "closed": 780,
-   "closed_through": "2026-11-15",
-   "recent": 1406,
+   "as_of": "2026-12-19",
+   "closed": 988,
+   "closed_through": "2026-11-16",
+   "recent": 1313,
    "repo": "playwright-config",
-   "total": 2440
+   "total": 2454
   },
   "@sebastienrousseau/pm2md": {
-   "as_of": "2026-12-18",
-   "closed": 720,
-   "closed_through": "2026-11-15",
-   "recent": 45,
+   "as_of": "2026-12-19",
+   "closed": 721,
+   "closed_through": "2026-11-16",
+   "recent": 47,
    "repo": "pm2md",
-   "total": 767
+   "total": 770
   },
   "@sebastienrousseau/prettier-config": {
-   "as_of": "2026-12-18",
-   "closed": 7123,
-   "closed_through": "2026-11-15",
-   "recent": 4157,
+   "as_of": "2026-12-19",
+   "closed": 7783,
+   "closed_through": "2026-11-16",
+   "recent": 4061,
    "repo": "prettier-config",
-   "total": 12129
+   "total": 12197
   },
   "@sebastienrousseau/python-config": {
-   "as_of": "2026-12-18",
-   "closed": 356,
-   "closed_through": "2026-11-15",
-   "recent": 133,
+   "as_of": "2026-12-19",
+   "closed": 360,
+   "closed_through": "2026-11-16",
+   "recent": 134,
    "repo": "python-config",
-   "total": 661
+   "total": 671
   },
   "@sebastienrousseau/r-config": {
-   "as_of": "2026-12-18",
-   "closed": 368,
-   "closed_through": "2026-11-15",
-   "recent": 118,
+   "as_of": "2026-12-19",
+   "closed": 527,
+   "closed_through": "2026-11-16",
+   "recent": 120,
    "repo": "r-config",
-   "total": 663
+   "total": 671
   },
   "@sebastienrousseau/remark-config": {
-   "as_of": "2026-12-18",
-   "closed": 3508,
-   "closed_through": "2026-11-15",
-   "recent": 373,
+   "as_of": "2026-12-19",
+   "closed": 3659,
+   "closed_through": "2026-11-16",
+   "recent": 359,
    "repo": "remark-config",
-   "total": 4057
+   "total": 4070
   },
   "@sebastienrousseau/ruby-config": {
-   "as_of": "2026-12-18",
-   "closed": 330,
-   "closed_through": "2026-11-15",
-   "recent": 116,
+   "as_of": "2026-12-19",
+   "closed": 333,
+   "closed_through": "2026-11-16",
+   "recent": 114,
    "repo": "ruby-config",
-   "total": 614
+   "total": 621
   },
   "@sebastienrousseau/rust-config": {
-   "as_of": "2026-12-18",
-   "closed": 330,
-   "closed_through": "2026-11-15",
-   "recent": 111,
+   "as_of": "2026-12-19",
+   "closed": 530,
+   "closed_through": "2026-11-16",
+   "recent": 113,
    "repo": "rust-config",
-   "total": 664
+   "total": 671
   },
   "@sebastienrousseau/semantic-release-config": {
-   "as_of": "2026-12-18",
-   "closed": 562,
-   "closed_through": "2026-11-15",
-   "recent": 344,
+   "as_of": "2026-12-19",
+   "closed": 734,
+   "closed_through": "2026-11-16",
+   "recent": 354,
    "repo": "semantic-release-config",
-   "total": 1098
+   "total": 1115
   },
   "@sebastienrousseau/shell-config": {
    "as_of": "2026-12-18",
@@ -1005,7 +1005,7 @@
      }
     },
     "packages": 94,
-    "recent": 2303411
+    "recent": 2312609
    }
   },
   "github": {
@@ -1298,7 +1298,7 @@
   "npm": {
    "as_of": "2026-12-18",
    "value": {
-    "all_time": 298552,
+    "all_time": 298937,
     "by": {
      "@passmcp/sdk": {
       "all_time": 267,
@@ -1469,83 +1469,83 @@
       "repo": "knip-config"
      },
      "@sebastienrousseau/kotlin-config": {
-      "all_time": 699,
+      "all_time": 706,
       "repo": "kotlin-config"
      },
      "@sebastienrousseau/lefthook-config": {
-      "all_time": 2417,
+      "all_time": 2431,
       "repo": "lefthook-config"
      },
      "@sebastienrousseau/lua-config": {
-      "all_time": 665,
+      "all_time": 673,
       "repo": "lua-config"
      },
      "@sebastienrousseau/maccfg": {
-      "all_time": 2775,
+      "all_time": 2785,
       "repo": "maccfg"
      },
      "@sebastienrousseau/markdownlint-config": {
-      "all_time": 8803,
+      "all_time": 8839,
       "repo": "markdownlint-config"
      },
      "@sebastienrousseau/mocha-config": {
-      "all_time": 7791,
+      "all_time": 7818,
       "repo": "mocha-config"
      },
      "@sebastienrousseau/noyalib-mcp": {
-      "all_time": 8134,
+      "all_time": 8181,
       "repo": "noyalib-mcp"
      },
      "@sebastienrousseau/noyalib-wasm": {
-      "all_time": 8756,
+      "all_time": 8814,
       "repo": "noyalib-wasm"
      },
      "@sebastienrousseau/open-sans": {
-      "all_time": 1667,
+      "all_time": 1675,
       "repo": "open-sans.github.io"
      },
      "@sebastienrousseau/oxlint-config": {
-      "all_time": 2431,
+      "all_time": 2446,
       "repo": "oxlint-config"
      },
      "@sebastienrousseau/php-config": {
-      "all_time": 669,
+      "all_time": 677,
       "repo": "php-config"
      },
      "@sebastienrousseau/playwright-config": {
-      "all_time": 2440,
+      "all_time": 2454,
       "repo": "playwright-config"
      },
      "@sebastienrousseau/pm2md": {
-      "all_time": 767,
+      "all_time": 770,
       "repo": "pm2md"
      },
      "@sebastienrousseau/prettier-config": {
-      "all_time": 12129,
+      "all_time": 12197,
       "repo": "prettier-config"
      },
      "@sebastienrousseau/python-config": {
-      "all_time": 661,
+      "all_time": 671,
       "repo": "python-config"
      },
      "@sebastienrousseau/r-config": {
-      "all_time": 663,
+      "all_time": 671,
       "repo": "r-config"
      },
      "@sebastienrousseau/remark-config": {
-      "all_time": 4057,
+      "all_time": 4070,
       "repo": "remark-config"
      },
      "@sebastienrousseau/ruby-config": {
-      "all_time": 614,
+      "all_time": 621,
       "repo": "ruby-config"
      },
      "@sebastienrousseau/rust-config": {
-      "all_time": 664,
+      "all_time": 671,
       "repo": "rust-config"
      },
      "@sebastienrousseau/semantic-release-config": {
-      "all_time": 1098,
+      "all_time": 1115,
       "repo": "semantic-release-config"
      },
      "@sebastienrousseau/shell-config": {
@@ -1598,7 +1598,7 @@
      }
     },
     "packages": 74,
-    "recent": 89589
+    "recent": 89133
    }
   },
   "pypi": {
