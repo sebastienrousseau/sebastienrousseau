@@ -1005,7 +1005,7 @@
      }
     },
     "packages": 94,
-    "recent": 2302694
+    "recent": 2308862
    }
   },
   "github": {
@@ -1052,8 +1052,6 @@
      "bankstatementparser.github.io": 4,
      "beonux": 0,
      "beonux-builder": 0,
-     "beonux-icons": 0,
-     "beonux-shell": 0,
      "biome-config": 0,
      "browserslist-config": 0,
      "c-config": 0,
