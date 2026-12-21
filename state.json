@@ -172,9 +172,9 @@
    "as_of": "2026-12-21",
    "closed": 3606,
    "closed_through": "2026-11-18",
-   "recent": 1089,
+   "recent": 1091,
    "repo": "crypto-service",
-   "total": 4712
+   "total": 4714
   },
   "@sebastienrousseau/crypto-react": {
    "as_of": "2026-12-21",
@@ -1005,7 +1005,7 @@
      }
     },
     "packages": 94,
-    "recent": 2304484
+    "recent": 2313627
    }
   },
   "github": {
@@ -1277,7 +1277,7 @@
      "twoofydesign": 0,
      "uon": 0,
      "uon.github.io": 0,
-     "vitest-config": 1,
+     "vitest-config": 0,
      "vrd": 5,
      "vrdlib.github.io": 0,
      "whitecollarboxingtraining.github.io": 0,
@@ -1289,13 +1289,13 @@
      "zig-config": 0,
      "zwift": 0
     },
-    "stars": 770
+    "stars": 769
    }
   },
   "npm": {
    "as_of": "2026-12-21",
    "value": {
-    "all_time": 303586,
+    "all_time": 303588,
     "by": {
      "@passmcp/sdk": {
       "all_time": 273,
@@ -1382,7 +1382,7 @@
       "repo": "crypto-service"
      },
      "@sebastienrousseau/crypto-prisma": {
-      "all_time": 4712,
+      "all_time": 4714,
       "repo": "crypto-service"
      },
      "@sebastienrousseau/crypto-react": {
@@ -1595,7 +1595,7 @@
      }
     },
     "packages": 74,
-    "recent": 89004
+    "recent": 89006
    }
   },
   "pypi": {
