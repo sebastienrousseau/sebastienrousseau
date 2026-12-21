@@ -5,12 +5,12 @@
  "site": "https://sebastienrousseau.com",
  "github": "https://github.com/sebastienrousseau",
  "numbers": {
-  "all_time_downloads": 56968222,
-  "recent_downloads": 2507242,
+  "all_time_downloads": 56968450,
+  "recent_downloads": 2514350,
   "github_stars": 770,
   "packages": 218,
   "window_days": 30,
-  "as_of": "2026-12-20",
+  "as_of": "2026-12-21",
   "display": {
    "all_time_downloads": "57M",
    "recent_downloads": "2.5M",
@@ -130,7 +130,7 @@
      "text": "Near-lock-free structured logging with OTLP export and a built-in MCP server.",
      "url": "https://github.com/sebastienrousseau/rlg",
      "stars": 6,
-     "downloads": 149304
+     "downloads": 149310
     },
     {
      "name": "libmake",
