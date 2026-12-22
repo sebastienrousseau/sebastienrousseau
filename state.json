@@ -329,162 +329,162 @@
    "total": 1347
   },
   "@sebastienrousseau/knip-config": {
-   "as_of": "2026-12-21",
-   "closed": 1027,
-   "closed_through": "2026-11-18",
-   "recent": 1302,
+   "as_of": "2026-12-22",
+   "closed": 1133,
+   "closed_through": "2026-11-19",
+   "recent": 1301,
    "repo": "knip-config",
    "total": 2450
   },
   "@sebastienrousseau/kotlin-config": {
-   "as_of": "2026-12-21",
-   "closed": 568,
-   "closed_through": "2026-11-18",
-   "recent": 137,
+   "as_of": "2026-12-22",
+   "closed": 573,
+   "closed_through": "2026-11-19",
+   "recent": 135,
    "repo": "kotlin-config",
    "total": 714
   },
   "@sebastienrousseau/lefthook-config": {
-   "as_of": "2026-12-21",
-   "closed": 1061,
-   "closed_through": "2026-11-18",
-   "recent": 1278,
+   "as_of": "2026-12-22",
+   "closed": 1168,
+   "closed_through": "2026-11-19",
+   "recent": 1276,
    "repo": "lefthook-config",
    "total": 2459
   },
   "@sebastienrousseau/lua-config": {
-   "as_of": "2026-12-21",
-   "closed": 550,
-   "closed_through": "2026-11-18",
-   "recent": 120,
+   "as_of": "2026-12-22",
+   "closed": 555,
+   "closed_through": "2026-11-19",
+   "recent": 116,
    "repo": "lua-config",
    "total": 679
   },
   "@sebastienrousseau/maccfg": {
-   "as_of": "2026-12-21",
-   "closed": 2692,
-   "closed_through": "2026-11-18",
-   "recent": 96,
+   "as_of": "2026-12-22",
+   "closed": 2693,
+   "closed_through": "2026-11-19",
+   "recent": 94,
    "repo": "maccfg",
    "total": 2792
   },
   "@sebastienrousseau/markdownlint-config": {
-   "as_of": "2026-12-21",
-   "closed": 5781,
-   "closed_through": "2026-11-18",
-   "recent": 3022,
+   "as_of": "2026-12-22",
+   "closed": 5920,
+   "closed_through": "2026-11-19",
+   "recent": 2979,
    "repo": "markdownlint-config",
    "total": 9068
   },
   "@sebastienrousseau/mocha-config": {
-   "as_of": "2026-12-21",
-   "closed": 5422,
-   "closed_through": "2026-11-18",
-   "recent": 2350,
+   "as_of": "2026-12-22",
+   "closed": 5530,
+   "closed_through": "2026-11-19",
+   "recent": 2316,
    "repo": "mocha-config",
    "total": 7978
   },
   "@sebastienrousseau/noyalib-mcp": {
-   "as_of": "2026-12-21",
-   "closed": 6772,
-   "closed_through": "2026-11-18",
-   "recent": 1232,
+   "as_of": "2026-12-22",
+   "closed": 6783,
+   "closed_through": "2026-11-19",
+   "recent": 1226,
    "repo": "noyalib-mcp",
    "total": 8223
   },
   "@sebastienrousseau/noyalib-wasm": {
-   "as_of": "2026-12-21",
-   "closed": 6428,
-   "closed_through": "2026-11-18",
-   "recent": 2287,
+   "as_of": "2026-12-22",
+   "closed": 6440,
+   "closed_through": "2026-11-19",
+   "recent": 2268,
    "repo": "noyalib-wasm",
    "total": 8899
   },
   "@sebastienrousseau/open-sans": {
-   "as_of": "2026-12-21",
-   "closed": 1578,
-   "closed_through": "2026-11-18",
-   "recent": 102,
+   "as_of": "2026-12-22",
+   "closed": 1579,
+   "closed_through": "2026-11-19",
+   "recent": 99,
    "repo": "open-sans.github.io",
    "total": 1685
   },
   "@sebastienrousseau/oxlint-config": {
-   "as_of": "2026-12-21",
-   "closed": 1057,
-   "closed_through": "2026-11-18",
-   "recent": 1296,
+   "as_of": "2026-12-22",
+   "closed": 1165,
+   "closed_through": "2026-11-19",
+   "recent": 1294,
    "repo": "oxlint-config",
    "total": 2475
   },
   "@sebastienrousseau/php-config": {
-   "as_of": "2026-12-21",
-   "closed": 549,
-   "closed_through": "2026-11-18",
-   "recent": 119,
+   "as_of": "2026-12-22",
+   "closed": 558,
+   "closed_through": "2026-11-19",
+   "recent": 116,
    "repo": "php-config",
    "total": 684
   },
   "@sebastienrousseau/playwright-config": {
-   "as_of": "2026-12-21",
-   "closed": 1034,
-   "closed_through": "2026-11-18",
-   "recent": 1317,
+   "as_of": "2026-12-22",
+   "closed": 1141,
+   "closed_through": "2026-11-19",
+   "recent": 1314,
    "repo": "playwright-config",
    "total": 2480
   },
   "@sebastienrousseau/pm2md": {
-   "as_of": "2026-12-21",
-   "closed": 722,
-   "closed_through": "2026-11-18",
-   "recent": 49,
+   "as_of": "2026-12-22",
+   "closed": 723,
+   "closed_through": "2026-11-19",
+   "recent": 47,
    "repo": "pm2md",
    "total": 774
   },
   "@sebastienrousseau/prettier-config": {
-   "as_of": "2026-12-21",
-   "closed": 7972,
-   "closed_through": "2026-11-18",
-   "recent": 4146,
+   "as_of": "2026-12-22",
+   "closed": 8136,
+   "closed_through": "2026-11-19",
+   "recent": 4089,
    "repo": "prettier-config",
    "total": 12445
   },
   "@sebastienrousseau/python-config": {
-   "as_of": "2026-12-21",
-   "closed": 528,
-   "closed_through": "2026-11-18",
-   "recent": 139,
+   "as_of": "2026-12-22",
+   "closed": 537,
+   "closed_through": "2026-11-19",
+   "recent": 136,
    "repo": "python-config",
    "total": 683
   },
   "@sebastienrousseau/r-config": {
-   "as_of": "2026-12-21",
-   "closed": 545,
-   "closed_through": "2026-11-18",
-   "recent": 121,
+   "as_of": "2026-12-22",
+   "closed": 551,
+   "closed_through": "2026-11-19",
+   "recent": 119,
    "repo": "r-config",
    "total": 678
   },
   "@sebastienrousseau/remark-config": {
-   "as_of": "2026-12-21",
-   "closed": 3684,
-   "closed_through": "2026-11-18",
-   "recent": 426,
+   "as_of": "2026-12-22",
+   "closed": 3711,
+   "closed_through": "2026-11-19",
+   "recent": 424,
    "repo": "remark-config",
    "total": 4154
   },
   "@sebastienrousseau/ruby-config": {
-   "as_of": "2026-12-21",
-   "closed": 498,
-   "closed_through": "2026-11-18",
-   "recent": 116,
+   "as_of": "2026-12-22",
+   "closed": 507,
+   "closed_through": "2026-11-19",
+   "recent": 112,
    "repo": "ruby-config",
    "total": 628
   },
   "@sebastienrousseau/rust-config": {
-   "as_of": "2026-12-21",
-   "closed": 553,
-   "closed_through": "2026-11-18",
-   "recent": 115,
+   "as_of": "2026-12-22",
+   "closed": 558,
+   "closed_through": "2026-11-19",
+   "recent": 112,
    "repo": "rust-config",
    "total": 677
   },
@@ -1005,7 +1005,7 @@
      }
     },
     "packages": 94,
-    "recent": 2284958
+    "recent": 2292010
    }
   },
   "github": {
@@ -1595,7 +1595,7 @@
      }
     },
     "packages": 74,
-    "recent": 88452
+    "recent": 88255
    }
   },
   "pypi": {
