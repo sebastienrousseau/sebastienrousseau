@@ -6,15 +6,15 @@
  "github": "https://github.com/sebastienrousseau",
  "numbers": {
   "all_time_downloads": 57188237,
-  "recent_downloads": 2483160,
-  "github_stars": 770,
+  "recent_downloads": 2489049,
+  "github_stars": 771,
   "packages": 218,
   "window_days": 30,
   "as_of": "2026-12-24",
   "display": {
    "all_time_downloads": "57.2M",
    "recent_downloads": "2.5M",
-   "github_stars": "770",
+   "github_stars": "771",
    "packages": "218"
   }
  },
@@ -170,7 +170,7 @@
      "lang": "Shell",
      "text": "A cross-platform workstation control plane on chezmoi, with adaptive themes and AI CLI workflows.",
      "url": "https://github.com/sebastienrousseau/dotfiles",
-     "stars": 86,
+     "stars": 87,
      "downloads": 23222
     },
     {

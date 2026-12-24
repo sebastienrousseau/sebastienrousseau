@@ -1005,7 +1005,7 @@
      }
     },
     "packages": 94,
-    "recent": 2253440
+    "recent": 2259329
    }
   },
   "github": {
@@ -1090,7 +1090,7 @@
      "devkit": 0,
      "docker-config": 0,
      "dot-top": 0,
-     "dotfiles": 86,
+     "dotfiles": 87,
      "dotfiles.github.io": 26,
      "draft": 3,
      "draftlib.github.io": 1,
@@ -1289,7 +1289,7 @@
      "zig-config": 0,
      "zwift": 0
     },
-    "stars": 770
+    "stars": 771
    }
   },
   "npm": {
