@@ -5,8 +5,8 @@
  "site": "https://sebastienrousseau.com",
  "github": "https://github.com/sebastienrousseau",
  "numbers": {
-  "all_time_downloads": 57175997,
-  "recent_downloads": 2477565,
+  "all_time_downloads": 57188237,
+  "recent_downloads": 2483160,
   "github_stars": 770,
   "packages": 218,
   "window_days": 30,
@@ -73,7 +73,7 @@
      "text": "FIPS 203 ML-KEM for Rust. Pure Rust, no_std, ACVP 180/180 and KyberSlash-clean.",
      "url": "https://github.com/sebastienrousseau/kyberlib",
      "stars": 50,
-     "downloads": 11235
+     "downloads": 11237
     },
     {
      "name": "crypto-service",
@@ -114,7 +114,7 @@
      "text": "Secure-by-default static sites with WCAG 2.2 AA validation and CSP and SRI hardening.",
      "url": "https://github.com/sebastienrousseau/static-site-generator",
      "stars": 61,
-     "downloads": 64692
+     "downloads": 64697
     },
     {
      "name": "noyalib",
@@ -122,7 +122,7 @@
      "text": "YAML 1.2 for Rust: zero unsafe, full serde, lossless CST editing and JSON Schema.",
      "url": "https://github.com/sebastienrousseau/noyalib",
      "stars": 15,
-     "downloads": 2075994
+     "downloads": 2078931
     },
     {
      "name": "rlg",
@@ -130,7 +130,7 @@
      "text": "Near-lock-free structured logging with OTLP export and a built-in MCP server.",
      "url": "https://github.com/sebastienrousseau/rlg",
      "stars": 6,
-     "downloads": 151116
+     "downloads": 151420
     },
     {
      "name": "libmake",
@@ -138,7 +138,7 @@
      "text": "A code generator that removes the repetitive work of building high-quality Rust libraries.",
      "url": "https://github.com/sebastienrousseau/libmake",
      "stars": 30,
-     "downloads": 31007
+     "downloads": 31011
     }
    ]
   },
@@ -186,25 +186,25 @@
  ],
  "articles": [
   {
-   "title": "Agentic Payments in Wholesale Finance: Delegated Decisions, Not Automated Execution",
-   "topic": "APPLIED AI",
-   "date": "9 December 2026",
-   "published": "2026-12-09",
-   "url": "https://sebastienrousseau.com/2026-12-09-agentic-payments-in-wholesale-finance-delegated-decisions-not-automated-execution/"
+   "title": "Quantum-Safe Banking: Where Three Sources Stand on Migration, Latency and Agility",
+   "topic": "PAYMENTS & MONEY",
+   "date": "24 December 2026",
+   "published": "2026-12-24",
+   "url": "https://sebastienrousseau.com/2026-12-24-quantum-safe-banking-where-three-sources-stand-on-migration-latency-and-agility/"
   },
   {
-   "title": "Nobody Owns Agent Security: Inside a 9,720-Cell MCP Tool-Poisoning Measurement",
-   "topic": "APPLIED AI",
-   "date": "3 December 2026",
-   "published": "2026-12-03",
-   "url": "https://sebastienrousseau.com/2026-12-03-mcp-tool-poisoning-nobody-owns-agent-security/"
+   "title": "Post-Quantum Exposure in Digital Money: Where Three Sources Stand",
+   "topic": "PAYMENTS & MONEY",
+   "date": "24 December 2026",
+   "published": "2026-12-24",
+   "url": "https://sebastienrousseau.com/2026-12-24-post-quantum-exposure-in-digital-money-where-three-sources-stand/"
   },
   {
-   "title": "Spot-Checking Cloud AI: Faster Proofs of Inference, Weaker Guarantees",
-   "topic": "APPLIED AI",
-   "date": "2 December 2026",
-   "published": "2026-12-02",
-   "url": "https://sebastienrousseau.com/2026-12-02-spot-checking-cloud-ai-inference/"
+   "title": "ISO 20022 Payment Infrastructure: Blockchain Emulation and Failure Detection Compared",
+   "topic": "PAYMENTS & MONEY",
+   "date": "24 December 2026",
+   "published": "2026-12-24",
+   "url": "https://sebastienrousseau.com/2026-12-24-iso-20022-payment-infrastructure-blockchain-emulation-and-failure-detection-compared/"
   }
  ],
  "links": [
