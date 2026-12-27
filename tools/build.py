@@ -4,10 +4,10 @@ make            # or: uv run --no-project --with fonttools==... tools/build.py
 
 The panels that change (numbers, latest articles, project cards with their
 stars and downloads) are not drawn here:
-tools/live.py renders them onto the profile-data branch, and the README
-points there. This build needs no network beyond the pinned fonts, and its
-output is a pure function of profile.toml and tools/, so CI checks that
-the committed files match it.
+tools/live.py renders them onto the profile-data branch. The README loads
+every panel through cloudcdn.pro, which reads both branches. This build
+needs no network beyond the pinned fonts, and its output is a pure function
+of profile.toml and tools/, so CI checks that the committed files match it.
 """
 
 from __future__ import annotations
@@ -72,7 +72,7 @@ def pic(name: str, alt: str, url: str | None = None, width: str = "100%", base: 
 
 
 def page(cfg: dict, alts: dict[str, str], creators: int = 0) -> str:
-    gh, site, live = cfg["github"], cfg["site"], cfg["live"]
+    gh, site, live, static = cfg["github"], cfg["site"], cfg["live"], cfg["static"]
     links = " &nbsp;·&nbsp; ".join(
         f'<a href="{html.escape(x["url"])}">{html.escape(x["label"])}</a>' for x in cfg["finale"]["links"]
     )
@@ -90,7 +90,7 @@ def page(cfg: dict, alts: dict[str, str], creators: int = 0) -> str:
     for p in cfg["pillars"]:
         cards = [pic(f"card-{r['name']}", panels.card_alt(r), f"{gh}/{r['name']}", "49%", live) for r in p["repos"]]
         out += [
-            pic(f"section-{p['key']}", alts[f"section-{p['key']}"]),
+            pic(f"section-{p['key']}", alts[f"section-{p['key']}"], base=static),
             "<p>\n" + "\n".join(cards) + "\n</p>",
             f'<p align="right"><a href="{html.escape(p["more"])}">Learn more about {p["eyebrow"]} ›</a></p>',
         ]
@@ -100,14 +100,14 @@ def page(cfg: dict, alts: dict[str, str], creators: int = 0) -> str:
         for n in range(1, articles.COUNT + 1)
     ]
     out += [
-        pic("paper", alts["paper"], cfg["paper"]["url"]),
-        pic("desk", alts["desk"]),
+        pic("paper", alts["paper"], cfg["paper"]["url"], base=static),
+        pic("desk", alts["desk"], base=static),
         "<p>\n" + "\n".join(desk) + "\n</p>",
         f'<p align="right"><a href="{index}">See all articles ›</a></p>',
-        pic("finale", alts["finale"], f"{site}/contact/"),
+        pic("finale", alts["finale"], f"{site}/contact/", base=static),
         f'<p align="center"><sub>Built from <a href="profile.toml">profile.toml</a> in the typefaces'
         f' and colours of <a href="{site}">sebastienrousseau.com</a>.'
-        f' Live data: <a href="{live.removesuffix("/assets")}/profile.json">profile.json</a>.</sub></p>',
+        f' Live data: <a href="{cfg["data"]}">profile.json</a>.</sub></p>',
     ]
     if creators:
         out.append(

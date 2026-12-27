@@ -8,7 +8,11 @@ github = "https://github.com/sebastienrousseau"
 clock = "https://profile-clock.team-rousseau-account.workers.dev/api/clock"
 # The live panels (numbers, latest articles): tools/live.py renders them onto
 # the profile-data branch every few hours (.github/workflows/refresh.yml).
-live = "https://raw.githubusercontent.com/sebastienrousseau/sebastienrousseau/profile-data/assets"
+# cloudcdn.pro reads that branch, and assets/ on main for the static panels,
+# and keeps the last good copy when GitHub's file server answers 503.
+live = "https://cloudcdn.pro/live/sebastienrousseau-data"
+static = "https://cloudcdn.pro/live/sebastienrousseau"
+data = "https://raw.githubusercontent.com/sebastienrousseau/sebastienrousseau/profile-data/profile.json"
 
 [hero]
 eyebrow = "Sebastien Rousseau · London"
