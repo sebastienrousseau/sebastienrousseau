@@ -1005,7 +1005,7 @@
      }
     },
     "packages": 94,
-    "recent": 2159767
+    "recent": 2163182
    }
   },
   "github": {
@@ -1258,7 +1258,7 @@
      "static-site-generator": 61,
      "static-site-generator.github.io": 1,
      "staticdatagen": 3,
-     "staticweaver": 4,
+     "staticweaver": 5,
      "stratos": 1,
      "structured-address-fix": 1,
      "structured-address-fix-mcp": 1,
@@ -1290,7 +1290,7 @@
      "zig-config": 0,
      "zwift": 0
     },
-    "stars": 775
+    "stars": 776
    }
   },
   "npm": {
