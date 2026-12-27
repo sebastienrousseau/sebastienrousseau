@@ -49,14 +49,20 @@ def test_articles_markup_change_is_loud():
         articles.parse("https://site.test", index(("2026-08-02", "Only", "AI")))
 
 
-def test_readme_takes_live_panels_from_the_data_branch():
+def test_readme_takes_every_panel_from_the_cdn():
     readme = build.page(CFG, {k: k for k in build.jobs(CFG)})
     base = CFG["live"]
-    assert base.endswith("/profile-data/assets")
+    assert base == "https://cloudcdn.pro/live/sebastienrousseau-data"
     for name in ("numbers", "article-1", "article-2", "article-3"):
         assert f'srcset="{base}/{name}-dark.svg"' in readme
         assert f'src="{base}/{name}-light.svg"' in readme
-    assert 'src="assets/numbers' not in readme
+    for name in ("section-payments", "paper", "desk", "finale"):
+        assert f'src="{CFG["static"]}/{name}-light.svg"' in readme
+    # GitHub's raw file server answers some requests with 503, so no picture may load from it.
+    pictures = re.findall(r'(?:src|srcset)="([^"]+)"', readme)
+    hosts = (f"{base}/", f"{CFG['static']}/", f"{CFG['clock']}/")
+    assert pictures
+    assert all(p.startswith(hosts) for p in pictures)
 
 
 def test_article_with_quotes_is_well_formed_svg():
@@ -260,7 +266,8 @@ def test_articles_carry_an_iso_date_for_machines():
 
 def test_readme_points_agents_at_profile_json():
     readme = build.page(CFG, {k: k for k in build.jobs(CFG)})
-    assert f"{CFG['live'].removesuffix('/assets')}/profile.json" in readme
+    data = "https://raw.githubusercontent.com/sebastienrousseau/sebastienrousseau/profile-data/profile.json"
+    assert f'href="{data}"' in readme
 
 
 @pytest.mark.parametrize("stars", [999, 1_000, 12_345, 2_500_000])

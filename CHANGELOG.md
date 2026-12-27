@@ -5,6 +5,13 @@ based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [0.0.19] - Unreleased
 
+### Fixed
+
+- Pictures no longer go missing from the profile. `README.md` loads every
+  panel from `cloudcdn.pro/live/`, which reads `main` and `profile-data`
+  and keeps the last good copy. GitHub's raw file server answered some
+  requests with 503, and each one left a broken image.
+
 ### Added
 
 - The hero's clock alone: `make` writes `assets/clock-<mode>.svg` and

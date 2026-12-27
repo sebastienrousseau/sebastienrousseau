@@ -25,8 +25,10 @@ flowchart TD
 * **Live panels** (the numbers, the project cards with each repo's stars
   and downloads, and the three latest articles) change every few hours.
   They are rendered onto the `profile-data` branch so a refresh never needs
-  a commit to the protected `main`. `README.md` points at that branch's raw
-  files.
+  a commit to the protected `main`.
+* **Delivery**: `README.md` loads both kinds from `cloudcdn.pro/live/`, which
+  reads the two branches and keeps the last good copy. GitHub's raw file
+  server answers some requests with 503, which left broken images.
 * **The hero clock** is served by a separate Cloudflare Worker (source in
   the sebastienrousseau.github.io repository, `workers/clock.js`). It
   replaces the `/*clock*/` marker in the committed hero SVG with CSS that
