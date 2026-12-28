@@ -599,6 +599,13 @@
    "value": {
     "items": [
      {
+      "date": "28 December 2026",
+      "published": "2026-12-28",
+      "title": "Post-Quantum Handshake Recovery: What a 20-Line Check Fixes",
+      "topic": "INFRA & CRYPTOGRAPHY",
+      "url": "https://sebastienrousseau.com/2026-12-28-post-quantum-handshake-recovery-what-a-20-line-check-fixes/"
+     },
+     {
       "date": "27 December 2026",
       "published": "2026-12-27",
       "title": "Payment Consent Can Go Stale Before a Payment Commits",
@@ -611,13 +618,6 @@
       "title": "Quantum-Safe Banking: Where Three Sources Stand on Migration, Latency and Agility",
       "topic": "PAYMENTS & MONEY",
       "url": "https://sebastienrousseau.com/2026-12-24-quantum-safe-banking-where-three-sources-stand-on-migration-latency-and-agility/"
-     },
-     {
-      "date": "24 December 2026",
-      "published": "2026-12-24",
-      "title": "Post-Quantum Exposure in Digital Money: Where Three Sources Stand",
-      "topic": "PAYMENTS & MONEY",
-      "url": "https://sebastienrousseau.com/2026-12-24-post-quantum-exposure-in-digital-money-where-three-sources-stand/"
      }
     ]
    }
@@ -1005,7 +1005,7 @@
      }
     },
     "packages": 94,
-    "recent": 2149951
+    "recent": 2158118
    }
   },
   "github": {

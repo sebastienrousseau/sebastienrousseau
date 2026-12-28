@@ -6,7 +6,7 @@
  "github": "https://github.com/sebastienrousseau",
  "numbers": {
   "all_time_downloads": 57374390,
-  "recent_downloads": 2352528,
+  "recent_downloads": 2360695,
   "github_stars": 776,
   "packages": 218,
   "window_days": 30,
@@ -186,6 +186,13 @@
  ],
  "articles": [
   {
+   "title": "Post-Quantum Handshake Recovery: What a 20-Line Check Fixes",
+   "topic": "INFRA & CRYPTOGRAPHY",
+   "date": "28 December 2026",
+   "published": "2026-12-28",
+   "url": "https://sebastienrousseau.com/2026-12-28-post-quantum-handshake-recovery-what-a-20-line-check-fixes/"
+  },
+  {
    "title": "Payment Consent Can Go Stale Before a Payment Commits",
    "topic": "PAYMENTS & MONEY",
    "date": "27 December 2026",
@@ -198,13 +205,6 @@
    "date": "24 December 2026",
    "published": "2026-12-24",
    "url": "https://sebastienrousseau.com/2026-12-24-quantum-safe-banking-where-three-sources-stand-on-migration-latency-and-agility/"
-  },
-  {
-   "title": "Post-Quantum Exposure in Digital Money: Where Three Sources Stand",
-   "topic": "PAYMENTS & MONEY",
-   "date": "24 December 2026",
-   "published": "2026-12-24",
-   "url": "https://sebastienrousseau.com/2026-12-24-post-quantum-exposure-in-digital-money-where-three-sources-stand/"
   }
  ],
  "links": [
