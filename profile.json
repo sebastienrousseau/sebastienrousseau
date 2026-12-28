@@ -5,12 +5,12 @@
  "site": "https://sebastienrousseau.com",
  "github": "https://github.com/sebastienrousseau",
  "numbers": {
-  "all_time_downloads": 57358952,
-  "recent_downloads": 2330417,
+  "all_time_downloads": 57359209,
+  "recent_downloads": 2336409,
   "github_stars": 776,
   "packages": 218,
   "window_days": 30,
-  "as_of": "2026-12-27",
+  "as_of": "2026-12-28",
   "display": {
    "all_time_downloads": "57.4M",
    "recent_downloads": "2.3M",
