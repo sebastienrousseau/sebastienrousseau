@@ -5,12 +5,12 @@
  "site": "https://sebastienrousseau.com",
  "github": "https://github.com/sebastienrousseau",
  "numbers": {
-  "all_time_downloads": 57411367,
-  "recent_downloads": 2340232,
+  "all_time_downloads": 57427295,
+  "recent_downloads": 2346043,
   "github_stars": 761,
   "packages": 218,
   "window_days": 30,
-  "as_of": "2026-12-28",
+  "as_of": "2026-12-29",
   "display": {
    "all_time_downloads": "57.4M",
    "recent_downloads": "2.3M",
@@ -114,7 +114,7 @@
      "text": "Secure-by-default static sites with WCAG 2.2 AA validation and CSP and SRI hardening.",
      "url": "https://github.com/sebastienrousseau/static-site-generator",
      "stars": 61,
-     "downloads": 65396
+     "downloads": 65438
     },
     {
      "name": "noyalib",
@@ -122,7 +122,7 @@
      "text": "YAML 1.2 for Rust: zero unsafe, full serde, lossless CST editing and JSON Schema.",
      "url": "https://github.com/sebastienrousseau/noyalib",
      "stars": 15,
-     "downloads": 2133997
+     "downloads": 2137116
     },
     {
      "name": "rlg",
@@ -130,7 +130,7 @@
      "text": "Near-lock-free structured logging with OTLP export and a built-in MCP server.",
      "url": "https://github.com/sebastienrousseau/rlg",
      "stars": 6,
-     "downloads": 152506
+     "downloads": 152553
     },
     {
      "name": "libmake",
