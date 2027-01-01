@@ -164,9 +164,9 @@
    "as_of": "2027-01-01",
    "closed": 3802,
    "closed_through": "2026-11-29",
-   "recent": 652,
+   "recent": 654,
    "repo": "crypto-service",
-   "total": 4687
+   "total": 4689
   },
   "@sebastienrousseau/crypto-prisma": {
    "as_of": "2027-01-01",
@@ -625,7 +625,7 @@
   "crates": {
    "as_of": "2027-01-01",
    "value": {
-    "all_time": 56634401,
+    "all_time": 56645657,
     "by": {
      "agtmls-cli": {
       "all_time": 42,
@@ -660,15 +660,15 @@
       "repo": "crypto-service-sdk-rust"
      },
      "dtt": {
-      "all_time": 163089,
+      "all_time": 163122,
       "repo": "dtt"
      },
      "euxis-commons": {
-      "all_time": 42982,
+      "all_time": 43049,
       "repo": "commons"
      },
      "frontmatter-gen": {
-      "all_time": 37359,
+      "all_time": 37387,
       "repo": "frontmatter-gen"
      },
      "hsh": {
@@ -692,11 +692,11 @@
       "repo": "hsh"
      },
      "html-generator": {
-      "all_time": 33636,
+      "all_time": 33664,
       "repo": "html-generator"
      },
      "http-handle": {
-      "all_time": 28520,
+      "all_time": 28548,
       "repo": "http-handle"
      },
      "idk": {
@@ -708,7 +708,7 @@
       "repo": "jspassgen-sdk-rust"
      },
      "kyberlib": {
-      "all_time": 11442,
+      "all_time": 11496,
       "repo": "kyberlib"
      },
      "kyberlib-simd": {
@@ -720,7 +720,7 @@
       "repo": "kyberlib"
      },
      "langweave": {
-      "all_time": 23207,
+      "all_time": 23235,
       "repo": "langweave"
      },
      "libmake": {
@@ -728,7 +728,7 @@
       "repo": "libmake"
      },
      "libyml": {
-      "all_time": 26076842,
+      "all_time": 26080030,
       "repo": "libyml"
      },
      "mcp-serve": {
@@ -740,11 +740,11 @@
       "repo": "mini-functions"
      },
      "mdx-gen": {
-      "all_time": 31793,
+      "all_time": 31822,
       "repo": "mdx-gen"
      },
      "metadata-gen": {
-      "all_time": 24983,
+      "all_time": 25011,
       "repo": "metadata-gen"
      },
      "mini-functions": {
@@ -760,7 +760,7 @@
       "repo": "noya-cli"
      },
      "noyalib": {
-      "all_time": 2184790,
+      "all_time": 2187726,
       "repo": "noyalib"
      },
      "noyalib-lsp": {
@@ -772,7 +772,7 @@
       "repo": "noyalib-mcp"
      },
      "noyalib-serde-yaml": {
-      "all_time": 86423,
+      "all_time": 86489,
       "repo": "noyalib-serde-yaml"
      },
      "noyalib-wasm": {
@@ -784,7 +784,7 @@
       "repo": "nucleusflow"
      },
      "oxml": {
-      "all_time": 23026,
+      "all_time": 23060,
       "repo": "oxml"
      },
      "oxml-cli": {
@@ -820,7 +820,7 @@
       "repo": "passmcp-sdk-rust"
      },
      "petitcarnets": {
-      "all_time": 3694,
+      "all_time": 3759,
       "repo": "petitcarnets"
      },
      "psph": {
@@ -828,11 +828,11 @@
       "repo": "mini-functions"
      },
      "qrc": {
-      "all_time": 13438,
+      "all_time": 13446,
       "repo": ""
      },
      "rlg": {
-      "all_time": 142647,
+      "all_time": 142662,
       "repo": "rlg"
      },
      "rlg-cli": {
@@ -840,7 +840,7 @@
       "repo": "rlg"
      },
      "rlg-core": {
-      "all_time": 2742,
+      "all_time": 2753,
       "repo": "rlg"
      },
      "rlg-ebpf": {
@@ -852,11 +852,11 @@
       "repo": "rlg"
      },
      "rlg-otlp": {
-      "all_time": 2989,
+      "all_time": 3001,
       "repo": "rlg"
      },
      "rlg-redact": {
-      "all_time": 2980,
+      "all_time": 2992,
       "repo": "rlg"
      },
      "rlg-report": {
@@ -876,31 +876,31 @@
       "repo": "rlg"
      },
      "rss-gen": {
-      "all_time": 31101,
+      "all_time": 31129,
       "repo": "rssgen"
      },
      "serde_yml": {
-      "all_time": 27216675,
+      "all_time": 27220952,
       "repo": "serde_yml"
      },
      "sitemap-gen": {
-      "all_time": 23688,
+      "all_time": 23716,
       "repo": "sitemap-gen"
      },
      "ssg": {
-      "all_time": 43812,
+      "all_time": 43839,
       "repo": "static-site-generator"
      },
      "ssg-a11y": {
-      "all_time": 3897,
+      "all_time": 3924,
       "repo": "static-site-generator"
      },
      "ssg-core": {
-      "all_time": 4383,
+      "all_time": 4410,
       "repo": "static-site-generator"
      },
      "ssg-i18n": {
-      "all_time": 3033,
+      "all_time": 3059,
       "repo": "static-site-generator"
      },
      "ssg-mcp": {
@@ -908,23 +908,23 @@
       "repo": "static-site-generator"
      },
      "ssg-rpc": {
-      "all_time": 4281,
+      "all_time": 4308,
       "repo": "static-site-generator"
      },
      "ssg-rpc-macro": {
-      "all_time": 4458,
+      "all_time": 4485,
       "repo": "static-site-generator"
      },
      "ssg-search": {
-      "all_time": 4162,
+      "all_time": 4189,
       "repo": "static-site-generator"
      },
      "staticdatagen": {
-      "all_time": 22981,
+      "all_time": 23009,
       "repo": "staticdatagen"
      },
      "staticweaver": {
-      "all_time": 23547,
+      "all_time": 23576,
       "repo": "staticweaver"
      },
      "staticweaver-async": {
@@ -936,7 +936,7 @@
       "repo": "staticweaver"
      },
      "staticweaver-core": {
-      "all_time": 1100,
+      "all_time": 1102,
       "repo": "staticweaver"
      },
      "tunnelward": {
@@ -988,7 +988,7 @@
       "repo": "tunnelward"
      },
      "vrd": {
-      "all_time": 158214,
+      "all_time": 158219,
       "repo": "vrd"
      },
      "wiserone": {
@@ -996,7 +996,7 @@
       "repo": "wiserone"
      },
      "xmlschema": {
-      "all_time": 8318,
+      "all_time": 8319,
       "repo": "xmlschema"
      },
      "xtasks": {
@@ -1005,7 +1005,7 @@
      }
     },
     "packages": 94,
-    "recent": 2071813
+    "recent": 2077248
    }
   },
   "github": {
@@ -1300,7 +1300,7 @@
   "npm": {
    "as_of": "2027-01-01",
    "value": {
-    "all_time": 321575,
+    "all_time": 321577,
     "by": {
      "@passmcp/sdk": {
       "all_time": 297,
@@ -1383,7 +1383,7 @@
       "repo": "crypto-service"
      },
      "@sebastienrousseau/crypto-middleware": {
-      "all_time": 4687,
+      "all_time": 4689,
       "repo": "crypto-service"
      },
      "@sebastienrousseau/crypto-prisma": {
@@ -1600,7 +1600,7 @@
      }
     },
     "packages": 74,
-    "recent": 74222
+    "recent": 74224
    }
   },
   "pypi": {
