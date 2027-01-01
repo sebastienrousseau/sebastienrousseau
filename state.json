@@ -1005,7 +1005,7 @@
      }
     },
     "packages": 94,
-    "recent": 2077248
+    "recent": 2083686
    }
   },
   "github": {
@@ -1091,9 +1091,16 @@
      "dart-config": 0,
      "devkit": 0,
      "docker-config": 0,
+     "dot-agent": 0,
      "dot-ai": 0,
+     "dot-attest": 0,
+     "dot-fleet": 0,
      "dot-mcp": 0,
      "dot-policy": 0,
+     "dot-secret": 0,
+     "dot-security": 0,
+     "dot-session": 0,
+     "dot-tool": 0,
      "dot-top": 0,
      "dot-ui": 0,
      "dotfiles": 88,
