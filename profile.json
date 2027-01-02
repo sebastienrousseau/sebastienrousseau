@@ -5,8 +5,8 @@
  "site": "https://sebastienrousseau.com",
  "github": "https://github.com/sebastienrousseau",
  "numbers": {
-  "all_time_downloads": 57668842,
-  "recent_downloads": 2215174,
+  "all_time_downloads": 57669094,
+  "recent_downloads": 2220881,
   "github_stars": 762,
   "packages": 218,
   "window_days": 30,
@@ -81,7 +81,7 @@
      "text": "50+ classical and post-quantum algorithms, including ML-KEM, ML-DSA and SLH-DSA.",
      "url": "https://github.com/sebastienrousseau/crypto-service",
      "stars": 9,
-     "downloads": 98293
+     "downloads": 98359
     },
     {
      "name": "hsh",
